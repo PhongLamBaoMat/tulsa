@@ -14,7 +14,7 @@ from tulsa.models import Blog
 
 async def bypass_redirect(context: ParselCrawlingContext):
     body = (await context.http_response.read()).decode()
-    match = re.search(r"document\.cookie=\"([=\w]+)\"", body, re.M)
+    match = re.search(r"document\.cookie=\"([=\w]+)\"", body, re.MULTILINE)
     if match:
         cookie = match.group(1)
         await context.add_requests(

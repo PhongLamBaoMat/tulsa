@@ -22,8 +22,8 @@ logger = logging.getLogger(__name__)
 
 async def error_handler(context: BasicCrawlingContext, error: BaseException):
     event, hint = event_from_exception(error)
-    event["message"] = f"{context.request.url} | {str(error)}"
-    event["exception"]["values"][-1]["value"] = f"{context.request.url} | {str(error)}"  # pyright: ignore [reportTypedDictNotRequiredAccess]
+    event["message"] = f"{context.request.url} | {error!s}"
+    event["exception"]["values"][-1]["value"] = f"{context.request.url} | {error!s}"  # pyright: ignore [reportTypedDictNotRequiredAccess]
 
     _ = sentry_sdk.capture_event(event, hint)
 

@@ -61,6 +61,5 @@ def parse(
 
     :return: A :class:`FeedParserDict`.
     """
-    ...
 
 __all__ = ["parse"]

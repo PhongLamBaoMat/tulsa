@@ -14,12 +14,12 @@ from .exceptions import (
 from .util import FeedParserDict
 
 __all__ = [
-    "parse",
-    "registerDateHandler",
-    "FeedParserDict",
-    "ThingsNobodyCaresAboutButMe",
     "CharacterEncodingOverride",
     "CharacterEncodingUnknown",
+    "FeedParserDict",
     "NonXMLContentType",
+    "ThingsNobodyCaresAboutButMe",
     "UndeclaredNamespace",
+    "parse",
+    "registerDateHandler",
 ]

@@ -75,11 +75,7 @@ class Spider(ParselCrawler):
         http_client = CurlImpersonateHttpClient()
         # We modify the default configuration to be able to disable TLS verification
         http_client._client_by_proxy_url[None] = _AsyncSession(  # pyright: ignore [reportPrivateUsage]
-            **{
-                "impersonate": "chrome",
-                "verify": False,
-                "allow_redirects": allow_redirects,
-            }
+            impersonate="chrome", verify=False, allow_redirects=allow_redirects
         )
         # Workaround solution to disable the storage
         kwargs["storage_client"] = MemoryStorageClient()

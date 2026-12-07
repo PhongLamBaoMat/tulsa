@@ -6,10 +6,10 @@ from typing import override
 from crawlee import Request
 from crawlee.crawlers import ParselCrawlingContext
 from crawlee.statistics import FinalStatistics
-from tulsa.helpers import parse_date
-from tulsa.models import Blog, Category
 
 from tulsa import Spider
+from tulsa.helpers import parse_date
+from tulsa.models import Blog, Category
 
 
 class HackenIoSpider(Spider):
