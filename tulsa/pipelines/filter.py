@@ -17,11 +17,11 @@ class DescriptionFilter(Pipeline):
         self.logger = logging.getLogger(__name__)
         # Optimize regex compilation, not sure it's necessary!
         self.__re1 = re.compile(
-            r"^The post .+ (first|appeared) on .+$", flags=re.M | re.I
+            r"^The post .+ (first|appeared) on .+$", flags=re.MULTILINE | re.IGNORECASE
         )
-        self.__re2 = re.compile(r"… .+Read More »$", flags=re.M | re.I)
-        self.__re3 = re.compile(r"^Read More ».+", flags=re.M | re.I)
-        self.__re4 = re.compile(r"Continue reading on .+$", flags=re.M | re.I)
+        self.__re2 = re.compile(r"… .+Read More »$", flags=re.MULTILINE | re.IGNORECASE)
+        self.__re3 = re.compile(r"^Read More ».+", flags=re.MULTILINE | re.IGNORECASE)
+        self.__re4 = re.compile(r"Continue reading on .+$", flags=re.MULTILINE | re.IGNORECASE)
 
     @property
     @override
