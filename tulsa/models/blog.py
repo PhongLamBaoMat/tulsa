@@ -3,6 +3,7 @@ from __future__ import annotations
 from datetime import datetime
 from time import mktime
 from typing import Annotated, Any
+from urllib.parse import urljoin
 
 from parsel.selector import Selector
 from pydantic import BaseModel, Field
@@ -34,28 +35,50 @@ class Blog(BaseModel):
 
     @staticmethod
     def from_html_selector(selector: Selector) -> Blog | None:
-        title = selector.xpath('//head/meta[@property="og:title"]/@content').get()
+        title = (
+            selector.xpath('//head/meta[@property="og:title"]/@content').get()
+            or selector.xpath('//head/meta[@name="og:title"]/@content').get()
+        )
         if not title:
             return None
         url = (
-            selector.xpath('//head/meta[@property="og:url"]/@content').get()
-            or selector.xpath('//head/link[@rel="canonical"]/@href').get()
+            selector.xpath('//head/link[@rel="canonical"]/@href').get()
+            or selector.xpath('//head/meta[@property="og:url"]/@content').get()
+            or selector.xpath('//head/meta[@name="og:url"]/@content').get()
         )
         if not url:
             return None
-        description = selector.xpath(
-            '//head/meta[@property="og:description"]/@content'
-        ).get()
-        thumbnail = selector.xpath('//head/meta[@property="og:image"]/@content').get()
+        description = (
+            selector.xpath('//head/meta[@property="og:description"]/@content').get()
+            or selector.xpath('//head/meta[@name="og:description"]/@content').get()
+        )
+        thumbnail = (
+            selector.xpath('//head/meta[@property="og:image"]/@content').get()
+            or selector.xpath('//head/meta[@name="og:image"]/@content').get()
+        )
         # TODO: published has more property names
-        published = selector.xpath(
-            '//head/meta[@property="article:published_time"]/@content'
-        ).get()
+        published = (
+            selector.xpath(
+                '//head/meta[@property="article:published_time"]/@content'
+            ).get()
+            or selector.xpath(
+                '//head/meta[@name="article:published_time"]/@content'
+            ).get()
+            or selector.xpath(
+                '//head/meta[@property="article:modified_time"]/@content'
+            ).get()
+            or selector.xpath(
+                '//head/meta[@name="article:modified_time"]/@content'
+            ).get()
+        )
+        author = selector.xpath('//head/meta[@name="author"]/@content').get()
         item = Blog(url=url, title=title)
         if description:
             item.description = description
         if thumbnail:
-            item.thumbnail = thumbnail
+            item.thumbnail = urljoin(url, thumbnail)
+        if author:
+            item.author = author
         if published:
             published = parse_date(published)
             if published:
@@ -68,10 +91,10 @@ class Blog(BaseModel):
         """
         Current supports "SocialMediaPosting", "Article"
         """
-        title = ""
-        url = ""
+        title = None
+        url = None
         description = None
-        thumnail = None
+        thumbnail = None
         published = None
         author = None
 
@@ -79,23 +102,43 @@ class Blog(BaseModel):
             title = obj["headline"]
             url = obj["url"]
             description = obj["description"]
-            thumnail = obj["image"][0] if len(obj.get("image", [])) > 0 else None
+            thumbnail = obj["image"][0] if len(obj.get("image", [])) > 0 else None
             published = parse_date(obj["datePublished"])
+            if obj.get("author") and obj["author"].get("name"):
+                author = obj["author"]["name"]
         elif obj.get("@type") == "Article":
-            title = obj["name"]
-            url = obj["url"]
+            title = obj.get("name") or obj.get("headline")
+            url = obj.get("url") or (
+                obj["mainEntityOfPage"]["@id"]
+                if obj.get("mainEntityOfPage") and obj["mainEntityOfPage"].get("@id")
+                else None
+            )
+            thumbnail = obj.get("image")
             description = obj["description"]
             published = parse_date(obj["datePublished"])
             if obj.get("author") and obj["author"].get("name"):
                 author = obj["author"]["name"]
+        elif obj.get("@type") == "WebSite":
+            title = obj["headline"]
+            url = obj["url"]
+            description = obj["description"]
+            thumbnail = (
+                obj["image"]["url"]
+                if obj.get("image") and obj["image"].get("url")
+                else None
+            )
+            published = parse_date(obj["datePublished"])
+
+        if not url or not title:
+            return None
 
         item = Blog(url=url, title=title)
         if description:
             item.description = description
         if author:
             item.author = author
-        if thumnail:
-            item.thumbnail = thumnail
+        if thumbnail:
+            item.thumbnail = thumbnail
         if published:
             item.published = datetime.fromtimestamp(mktime(published))
 

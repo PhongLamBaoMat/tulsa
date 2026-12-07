@@ -31,10 +31,10 @@ class DescriptionFilter(Pipeline):
     @property
     @override
     def priority(self) -> int:
-        return 1
+        return 0
 
     @override
-    async def handle_item(self, item: BaseModel) -> BaseModel | None:
+    async def handle_item(self, item: BaseModel) -> BaseModel:
         if item.__class__ is Blog:
             item = cast(Blog, item)
             if item.description and len(item.description) > 0:
@@ -44,15 +44,48 @@ class DescriptionFilter(Pipeline):
                 item.description = self.__re4.sub("", item.description)
         try:
             if item.__getattribute__("description"):
-                description = item.__getattribute__("description")
+                description = cast(str, item.__getattribute__("description"))
                 for _ in range(5):
                     description = description.replace("\n\n\n", "\n\n")
+                description = (
+                    description.replace("\xa0 ", " ")
+                    .replace(" \xa0", " ")
+                    .replace("\xa0", "")
+                )
+                description = description.strip()
                 item.__setattr__("description", description)
         except Exception:
             pass
         # else:
         #     self.logger.warning(f"Unsupport item type: {item.__class__}")
         #     pass
+        return item
+
+
+class TitleFilter(Pipeline):
+    @property
+    @override
+    def enabled(self) -> bool:
+        return True
+
+    @property
+    @override
+    def priority(self) -> int:
+        return 0
+
+    @override
+    async def handle_item(self, item: BaseModel) -> BaseModel:
+        try:
+            if item.__getattribute__("title"):
+                title = cast(str, item.__getattribute__("title"))
+                title = title.replace("\xa0", " ")
+                for _ in range(5):
+                    title = title.replace("  ", " ")
+                title = title.strip()
+                item.__setattr__("title", title)
+        except Exception:
+            pass
+
         return item
 
 
@@ -65,10 +98,10 @@ class UrlDeduplication(Pipeline):
     @property
     @override
     def priority(self) -> int:
-        return 1
+        return 2
 
     @override
-    async def handle_item(self, item: BaseModel) -> BaseModel | None:
+    async def handle_item(self, item: BaseModel) -> BaseModel:
         if item.__class__ is Blog or item.__class__ is HacktivityBounty:
             url = cast(str, item.__getattribute__("url"))
             url = url.rstrip("/")
@@ -91,7 +124,7 @@ class OutOfDateItem(Pipeline):
     @property
     @override
     def priority(self) -> int:
-        return 0
+        return 1
 
     @override
     async def handle_item(self, item: BaseModel) -> BaseModel | None:

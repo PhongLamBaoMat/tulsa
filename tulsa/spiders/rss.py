@@ -8,9 +8,7 @@ from urllib.parse import urljoin, urlparse
 import feedparser
 from bs4 import BeautifulSoup
 from crawlee import Request
-from crawlee.crawlers import (
-    HttpCrawlingContext,
-)
+from crawlee.crawlers import ParselCrawlingContext
 from crawlee.statistics import FinalStatistics
 
 if TYPE_CHECKING:
@@ -53,6 +51,7 @@ def __should_skip_by_path(path: str) -> bool:
         "/posts/",
         "/tag/",
         "/tags/",
+        "/about.html",
     ]
 
 
@@ -111,10 +110,8 @@ def __fix_entry_link(entry_link: str, replacement: list[str] | None) -> str:
 
 def __process_entry_summary(entry: Item) -> str | None:
     """Process and extract the best summary from an entry."""
-    summary = (
-        entry.get("summary") or entry["content"][0].value
-        if entry.get("content")
-        else None
+    summary = entry.get("description") or (
+        entry["content"][0].value if entry.get("content") else None
     )
     if not summary:
         return None
@@ -178,7 +175,7 @@ def __extract_category(rss_url: str, entry: Item) -> Category | None:
     return None
 
 
-async def default_handler(context: HttpCrawlingContext) -> AsyncIterator[Blog]:
+async def default_handler(context: ParselCrawlingContext) -> AsyncIterator[Blog]:
     entries = feedparser.parse(await context.http_response.read()).entries
     user_data = cast(RssProperties, context.request.user_data)  # pyright: ignore [reportInvalidCast]
 

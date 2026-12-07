@@ -3,15 +3,15 @@ from datetime import datetime
 from typing import override
 from urllib.parse import urljoin
 
-from crawlee.crawlers import HttpCrawlingContext
+from crawlee.crawlers import ParselCrawlingContext
 from crawlee.statistics import FinalStatistics
 
 from tulsa import Spider
 from tulsa.models import Blog
 
 
-async def default_request_handler(context: HttpCrawlingContext):
-    for entry in json.loads(await context.http_response.read())["posts"]:
+async def default_request_handler(context: ParselCrawlingContext):
+    for entry in json.loads(await context.http_response.read())["posts"][:20]:
         if (
             entry["category"]["name"] != "security-research"
             and entry["category"]["name"] != "security"
