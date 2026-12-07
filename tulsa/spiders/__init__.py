@@ -114,9 +114,9 @@ def get_spiders(
 
 
 __all__ = [
-    "get_spiders",
     "BlogspotSpider",
     "RssSpider",
     "SpotifySpider",
     "YoutubeSpider",
+    "get_spiders",
 ]
