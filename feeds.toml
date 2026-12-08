@@ -111,6 +111,7 @@ rss = [
   { category = "generic", url = "https://0x44.cc/feed.xml" },
   { category = "generic", url = "https://0xacb.com/feed.xml" },
   { category = "generic", url = "https://0xdarkvortex.dev/feed.xml" },
+  { category = "generic", url = "https://0xdbgman.github.io/feed.xml" },
   { category = "generic", url = "https://0xeb.net/feed/" },
   { category = "generic", url = "https://0xninja.fr/posts/index.xml" },
   { category = "generic", url = "https://0xsp.com/feed/" },
