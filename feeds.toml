@@ -1095,6 +1095,7 @@ rss = [
   { category = "generic", url = "https://securosis.com/feed/" },
   { category = "generic", url = "https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml/221" },
   { category = "generic", url = "https://seeinglogic.com/index.xml" },
+  { category = "generic", url = "https://semgrep.dev/blog/rss/" },
   { category = "generic", url = "https://sensepost.com/rss.xml" },
   { category = "generic", url = "https://sergioprado.blog/index.xml" },
   { category = "generic", url = "https://serhack.me/index.xml" },
