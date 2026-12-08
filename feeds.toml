@@ -112,6 +112,7 @@ rss = [
   { category = "generic", url = "https://0mwindybug.github.io/feed.xml" },
   { category = "generic", url = "https://0x434b.dev/rss/" },
   { category = "generic", url = "https://0x44.cc/feed.xml" },
+  { category = "generic", url = "https://0xabe.io/feed.xml" },
   { category = "generic", url = "https://0xacb.com/feed.xml" },
   { category = "generic", url = "https://0xdarkvortex.dev/feed.xml" },
   { category = "generic", url = "https://0xeb.net/feed/" },
