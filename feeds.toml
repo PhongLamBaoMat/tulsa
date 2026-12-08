@@ -97,6 +97,9 @@ rss = [
   { category = "bug-bounty", url = "https://hatsfinance.medium.com/feed" },
   { category = "bug-bounty", url = "https://ndevtk.github.io/writeups/feed.xml" },
   { category = "bug-bounty", url = "https://ott3rly.com/feed/" },
+  { category = "bug-bounty", url = "https://simonkoeck.com/rss.xml", in_url = [
+    "/writeups/",
+  ] },
   { category = "bug-bounty", url = "https://www.yeswehack.com/rss.xml" },
   { category = "generic", url = "http://blog.pi3.com.pl/?feed=rss2" },
   { category = "generic", url = "http://feeds.trendmicro.com/TrendMicroSimplySecurity" },
