@@ -785,6 +785,7 @@ rss = [
   { category = "generic", url = "https://m0z.ie/feed" },
   { category = "generic", url = "https://m417z.com/feed.xml" },
   { category = "generic", url = "https://m4lwhere.medium.com/feed" },
+  { category = "generic", url = "https://mad31k.com/posts/index.xml" },
   { category = "generic", url = "https://mahaloz.re/feed.xml" },
   { category = "generic", url = "https://makemalware.com/index.xml" },
   { category = "generic", url = "https://maknee.github.io/feed" },
