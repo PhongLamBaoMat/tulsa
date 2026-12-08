@@ -70,12 +70,14 @@ class BlogspotSpider(Spider):
         token = os.getenv("BLOGSPOT_API_TOKEN")
         if not token:
             raise ValueError("BLOGSPOT_API_TOKEN environment variable is not set")
+        new_requests: list[Request] = []
         for r in requests:
-            r.url = f"https://www.googleapis.com/blogger/v3/blogs/byurl?url={r.url}&key={token}"
-            r.user_data["token"] = token  # pyright: ignore [reportUnknownMemberType]
-            r.user_data["max_items"] = 20  # pyright: ignore [reportUnknownMemberType]
-            r.user_data["label"] = "prefetch"  # pyright: ignore [reportUnknownMemberType]
-        self.requests = requests
+            req = Request.from_url(f"https://www.googleapis.com/blogger/v3/blogs/byurl?url={r.url}&key={token}")
+            req.user_data["token"] = token  # pyright: ignore [reportUnknownMemberType]
+            req.user_data["max_items"] = 20  # pyright: ignore [reportUnknownMemberType]
+            req.user_data["label"] = "prefetch"  # pyright: ignore [reportUnknownMemberType]
+            new_requests.append(req)
+        self.requests = new_requests
 
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]
