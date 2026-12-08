@@ -1541,6 +1541,7 @@ rss = [
   { category = "generic", url = "https://www.zerodayinitiative.com/blog/?format=rss" },
   { category = "generic", url = "https://www.zscaler.com/blogs/feeds/security-research" },
   { category = "generic", url = "https://x41-dsec.de/feed.xml" },
+  { category = "generic", url = "https://x64.sh/rss.xml" },
   { category = "generic", url = "https://x86.lol/feed.xml" },
   { category = "generic", url = "https://xairy.io/feed.xml" },
   { category = "generic", url = "https://xark.es/b/rss.xml" },
