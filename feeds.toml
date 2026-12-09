@@ -1162,6 +1162,7 @@ rss = [
   { category = "generic", url = "https://sud0ru.ghost.io/rss/" },
   { category = "generic", url = "https://sudorem.dev/index.xml" },
   { category = "generic", url = "https://summoning.team/blog/index.xml" },
+  { category = "generic", url = "https://superiornorthcyber.ca/rss.xml" },
   { category = "generic", url = "https://support.shellphish.net/feed.xml" },
   { category = "generic", url = "https://swarm.ptsecurity.com/feed/" },
   { category = "generic", url = "https://swisskyrepo.github.io/atom.xml" },
