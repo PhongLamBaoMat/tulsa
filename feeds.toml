@@ -1024,6 +1024,7 @@ rss = [
   { category = "generic", url = "https://research.ifcr.dk/feed" },
   { category = "generic", url = "https://research.meekolab.com/rss.xml" },
   { category = "generic", url = "https://research.openanalysis.net/feed.xml" },
+  { category = "generic", url = "https://research.snyk.io/rss.xml" },
   { category = "generic", url = "https://research.splunk.com/index.xml" },
   { category = "generic", url = "https://retooling.io/blog?format=rss" },
   { category = "generic", url = "https://retr0.blog/api/rss/feed.xml" },
