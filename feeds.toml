@@ -114,6 +114,7 @@ rss = [
   { category = "generic", url = "https://0xdbgman.github.io/feed.xml" },
   { category = "generic", url = "https://0xeb.net/feed/" },
   { category = "generic", url = "https://0xninja.fr/posts/index.xml" },
+  { category = "generic", url = "https://0xnubb.com/rss.xml" },
   { category = "generic", url = "https://0xsp.com/feed/" },
   { category = "generic", url = "https://0xstarlight.github.io/feed.xml" },
   { category = "generic", url = "https://0xsultan.github.io/feed.xml" },
