@@ -12,6 +12,7 @@ blogspot = [
   { category = "generic", url = "https://blog.infosectcbr.com.au" },
   { category = "generic", url = "https://blog.mindedsecurity.com" },
   { category = "generic", url = "https://blog.redxorblue.com" },
+  { category = "generic", url = "https://blog.secorizon.com" },
   { category = "generic", url = "https://blog.virustotal.com" },
   { category = "generic", url = "https://blog.yappare.com" },
   { category = "generic", url = "https://bushidotoken.blogspot.com" },
