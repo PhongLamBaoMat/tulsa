@@ -1463,6 +1463,7 @@ rss = [
   { category = "generic", url = "https://www.philvenables.com/blog-feed.xml" },
   { category = "generic", url = "https://www.phishlabs.com/feed" },
   { category = "generic", url = "https://www.picussecurity.com/resource/tag/article/atom.xml" },
+  { category = "generic", url = "https://www.piratemoo.com/rss/" },
   { category = "generic", url = "https://www.pixiepointsecurity.com/blog/index.xml" },
   { category = "generic", url = "https://www.plerion.com/blog/rss.xml" },
   { category = "generic", url = "https://www.pmnh.site/index.xml" },
