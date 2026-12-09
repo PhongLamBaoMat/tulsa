@@ -804,6 +804,7 @@ rss = [
   { category = "generic", url = "https://mcbuggy.github.io/feed.xml" },
   { category = "generic", url = "https://mccaulay.co.uk/feed/" },
   { category = "generic", url = "https://media.hardwear.io/feed/atom/" },
+  { category = "generic", url = "https://medium.com/@S3N4T0R/feed" },
   { category = "generic", url = "https://medium.com/@ale18109800/feed" },
   { category = "generic", url = "https://medium.com/feed/@InfoSecDion" },
   { category = "generic", url = "https://medium.com/feed/@bertinjoseb" },
