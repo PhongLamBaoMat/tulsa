@@ -301,6 +301,7 @@ rss = [
   { category = "generic", url = "https://blog.isosceles.com/rss/" },
   { category = "generic", url = "https://blog.jcfg.re/index.xml" },
   { category = "generic", url = "https://blog.jeti.pw/index.xml" },
+  { category = "generic", url = "https://blog.joeyta.ng/rss.xml" },
   { category = "generic", url = "https://blog.k3170makan.com/atom.xml" },
   { category = "generic", url = "https://blog.kandji.io/tag/threat-intelligence/rss.xml" },
   { category = "generic", url = "https://blog.karims.cloud/feed.xml" },
