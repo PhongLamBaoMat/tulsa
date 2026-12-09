@@ -6,9 +6,9 @@ from urllib.parse import urljoin
 from crawlee.crawlers import ParselCrawlingContext
 from crawlee.statistics import FinalStatistics
 
+from tulsa import Spider
 from tulsa.helpers import parse_date
 from tulsa.models import Blog
-from tulsa import Spider
 
 
 async def default_request_handler(context: ParselCrawlingContext):
