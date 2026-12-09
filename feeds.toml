@@ -25,7 +25,6 @@ blogspot = [
   { category = "generic", url = "https://hvinternals.blogspot.com" },
   { category = "generic", url = "https://hybrid-analysis.blogspot.com" },
   { category = "generic", url = "https://justhaifei1.blogspot.com" },
-  { category = "generic", url = "https://labs.ioactive.com" },
   { category = "generic", url = "https://mahmoudsec.blogspot.com" },
   { category = "generic", url = "https://malwaremaloney.blogspot.com" },
   { category = "generic", url = "https://martypc.blogspot.com" },
@@ -1405,6 +1404,9 @@ rss = [
   { category = "generic", url = "https://www.intruder.io/research/rss.xml" },
   { category = "generic", url = "https://www.invicti.com/blog/security-labs/rss.xml" },
   { category = "generic", url = "https://www.invictus-ir.com/news/rss.xml" },
+  { category = "generic", url = "https://www.ioactive.com/feed/", only_tags = [
+    "RESEARCH",
+  ] },
   { category = "generic", url = "https://www.jerkeby.se/newsletter/index.xml" },
   { category = "generic", url = "https://www.jonaslieb.de/index.xml" },
   { category = "generic", url = "https://www.kiyell.com/feed.xml" },
