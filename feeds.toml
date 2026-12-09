@@ -417,6 +417,7 @@ rss = [
   { category = "generic", url = "https://boschko.ca/rss/" },
   { category = "generic", url = "https://bountyplz.xyz/feed.xml" },
   { category = "generic", url = "https://br0k3nlab.com/posts/index.xml" },
+  { category = "generic", url = "https://breachidents.com/feed.xml" },
   { category = "generic", url = "https://breakdev.org/rss/" },
   { category = "generic", url = "https://brightprogrammer.in/index.xml" },
   { category = "generic", url = "https://brutecat.com/rss.xml" },
