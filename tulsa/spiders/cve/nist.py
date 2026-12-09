@@ -22,7 +22,7 @@ async def default_handler(context: ParselCrawlingContext) -> AsyncIterator[Cve]:
         if cve["vulnStatus"] == "Rejected":
             continue
         for value in cve["metrics"].values():
-            score = value[0]["cvssData"]["baseScore"]
+            score = value[0].get("cvssData", {"baseScore": 0})["baseScore"]
             break
         cve_id = cve["id"]
         description = cve["descriptions"][0]["value"]
