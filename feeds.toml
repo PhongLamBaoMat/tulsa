@@ -1357,7 +1357,6 @@ rss = [
   { category = "generic", url = "https://www.deep-kondah.com/rss/" },
   { category = "generic", url = "https://www.deepinstinct.com/blog/feed.xml" },
   { category = "generic", url = "https://www.df-f.com/blog?format=rss" },
-  { category = "generic", url = "https://www.dfirsec.au/rss/" },
   { category = "generic", url = "https://www.dillonfrankesecurity.com/posts/index.xml" },
   { category = "generic", url = "https://www.docker.com/blog/tag/security/feed/" },
   { category = "generic", url = "https://www.douglas.stebila.ca/blog/feed/rss-2.0.xml" },
