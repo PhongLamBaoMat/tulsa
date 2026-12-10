@@ -348,6 +348,7 @@ rss = [
   { category = "generic", url = "https://blog.vibri.us/feed.xml" },
   { category = "generic", url = "https://blog.videah.net/atom.xml" },
   { category = "generic", url = "https://blog.vidocsecurity.com/atom" },
+  { category = "generic", url = "https://blog.viettelcybersecurity.com/rss/" },
   { category = "generic", url = "https://blog.voorivex.team/rss.xml" },
   { category = "generic", url = "https://blog.washi.dev/feed.xml" },
   { category = "generic", url = "https://blog.webscout.io/rss/" },
