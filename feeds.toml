@@ -1294,7 +1294,6 @@ rss = [
   { category = "generic", url = "https://www.agwa.name/blog/feed" },
   { category = "generic", url = "https://www.alex-ionescu.com/feed/" },
   { category = "generic", url = "https://www.alteredsecurity.com/blog-feed.xml" },
-  { category = "generic", url = "https://www.ambionics.io/feeds/all.rss.xml" },
   { category = "generic", url = "https://www.andrea-allievi.com/feed/" },
   { category = "generic", url = "https://www.antitree.com/index.xml" },
   { category = "generic", url = "https://www.anvilsecure.com/feed/index.xml" },
