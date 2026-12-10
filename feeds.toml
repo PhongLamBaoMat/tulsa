@@ -1363,7 +1363,7 @@ rss = [
   { category = "generic", url = "https://www.douglas.stebila.ca/blog/feed/rss-2.0.xml" },
   { category = "generic", url = "https://www.dsinternals.com/en/feed.xml" },
   { category = "generic", url = "https://www.elastic.co/security-labs/rss/feed.xml" },
-  { category = "generic", url = "https://www.elttam.com/feed/" },
+  { category = "generic", url = "https://www.elttam.com/blog/rss.xml" },
   { category = "generic", url = "https://www.embeeresearch.io/rss/" },
   { category = "generic", url = "https://www.emulationonline.com/index.xml" },
   { category = "generic", url = "https://www.enablesecurity.com/blog/index.xml" },
