@@ -239,7 +239,6 @@ rss = [
   { category = "generic", url = "https://blog.beetles.io/rss/" },
   { category = "generic", url = "https://blog.bitsadmin.com/feed.xml" },
   { category = "generic", url = "https://blog.blacklanternsecurity.com/feed" },
-  { category = "generic", url = "https://blog.bugport.net/rss.xml" },
   { category = "generic", url = "https://blog.calif.io/feed" },
   { category = "generic", url = "https://blog.cerbero.io/feed" },
   { category = "generic", url = "https://blog.ceriksen.com/feed/" },
