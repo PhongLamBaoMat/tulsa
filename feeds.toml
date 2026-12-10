@@ -89,7 +89,6 @@ rss = [
   { category = "bug-bounty", url = "https://ott3rly.com/feed/" },
   { category = "bug-bounty", url = "https://www.yeswehack.com/rss.xml" },
   { category = "generic", url = "http://blog.pi3.com.pl/?feed=rss2" },
-  { category = "generic", url = "http://feeds.trendmicro.com/TrendMicroSimplySecurity" },
   { category = "generic", url = "http://www.kamilonurozkaleli.com/index.xml" },
   { category = "generic", url = "http://zitstif.no-ip.org/?feed=rss2" },
   { category = "generic", url = "https://0dave.ch/posts/index.xml" },
