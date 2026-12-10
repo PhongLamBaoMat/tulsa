@@ -698,7 +698,6 @@ rss = [
   { category = "generic", url = "https://jcjc-dev.com/atom.xml" },
   { category = "generic", url = "https://jdomeracki.github.io/atom.xml" },
   { category = "generic", url = "https://jeffreyappel.nl/feed/" },
-  { category = "generic", url = "https://jeroengui.be/feed/" },
   { category = "generic", url = "https://jerrygamblin.com/feed/" },
   { category = "generic", url = "https://jfrog.com/blog/category/security-and-devsecops/feed/" },
   { category = "generic", url = "https://jhalon.github.io/feed.xml" },
