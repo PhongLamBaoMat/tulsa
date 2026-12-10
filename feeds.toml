@@ -411,7 +411,6 @@ rss = [
   { category = "generic", url = "https://codeanlabs.com/category/research/feed/" },
   { category = "generic", url = "https://codedefender.io/rss.xml" },
   { category = "generic", url = "https://codeneverdies.github.io/index.xml" },
-  { category = "generic", url = "https://codesent.io/blog/code-sentinels-1/feed" },
   { category = "generic", url = "https://cofense.com/feed", only_tags = [
     "threat intelligence insights",
   ] },
