@@ -655,7 +655,6 @@ rss = [
   { category = "generic", url = "https://hesec.de/index.xml" },
   { category = "generic", url = "https://hetmehta.com/rss.xml" },
   { category = "generic", url = "https://hex-rays.com/blog/rss.xml" },
-  { category = "generic", url = "https://hexarcana.ch/feed/rss" },
   { category = "generic", url = "https://highon.coffee/feed.xml" },
   { category = "generic", url = "https://hnsecurity.it/category/articles/feed/" },
   { category = "generic", url = "https://hnsecurity.it/category/vulnerabilities/feed/" },
