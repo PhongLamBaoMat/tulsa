@@ -488,7 +488,10 @@ rss = [
   { category = "generic", url = "https://devco.re/rss" },
   { category = "generic", url = "https://develbranch.com/rss-feed.xml" },
   { category = "generic", url = "https://dfir-delight.de/index.xml" },
-  { category = "generic", url = "https://dfir.ch/posts/index.xml" },
+  { category = "generic", url = "https://dfir.ch/posts/index.xml", fix_link = [
+    "http://localhost:1313/",
+    "https://dfir.ch/",
+  ] },
   { category = "generic", url = "https://dfir.ru/feed/" },
   { category = "generic", url = "https://dfirtnt.wordpress.com/feed/" },
   { category = "generic", url = "https://diablohorn.com/feed/" },
