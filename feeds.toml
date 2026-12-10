@@ -1477,7 +1477,6 @@ rss = [
   { category = "generic", url = "https://www.praetorian.com/category/labs/feed/" },
   { category = "generic", url = "https://www.praetorian.com/category/vulnerability-research/feed/" },
   { category = "generic", url = "https://www.primeharbor.com/blog/index.xml" },
-  { category = "generic", url = "https://www.prizmlabs.io/blog-feed.xml" },
   { category = "generic", url = "https://www.proofpoint.com/us/threat-insight-blog.xml" },
   { category = "generic", url = "https://www.quasarops.com/feed.xml" },
   { category = "generic", url = "https://www.r00tedsec.es/index.xml" },
