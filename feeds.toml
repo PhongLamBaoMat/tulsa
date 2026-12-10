@@ -142,7 +142,7 @@ rss = [
   { category = "generic", url = "https://adamdoupe.com/atom.xml" },
   { category = "generic", url = "https://adepts.of0x.cc/feed.xml" },
   { category = "generic", url = "https://adityatelange.in/blog/index.xml" },
-  { category = "generic", url = "https://adnanthekhan.com/index.xml" },
+  { category = "generic", url = "https://adnanthekhan.com/rss.xml" },
   { category = "generic", url = "https://adrian-herrera.com/feed.xml" },
   { category = "generic", url = "https://adsecurity.org/?feed=rss2" },
   { category = "generic", url = "https://aff-wg.org/feed/" },
