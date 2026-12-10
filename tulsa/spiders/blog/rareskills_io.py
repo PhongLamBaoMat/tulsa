@@ -2,6 +2,7 @@ from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
 from typing import override
+from urllib.parse import urljoin
 
 from crawlee.crawlers import ParselCrawlingContext
 from crawlee.statistics import FinalStatistics
@@ -14,32 +15,30 @@ from tulsa.models import Blog, Category
 async def default_request_handler(
     context: ParselCrawlingContext,
 ) -> AsyncIterator[Blog]:
-    items = context.selector.xpath('//div[@class="brxe-ykotbt brxe-div blog-card"]')
+    items = context.selector.xpath('//div[@class="flex flex-col bg-white dark:bg-zinc-900/50 p-4 rounded-2xl corner-squircle border border-border shadow-border hover:shadow-none transition-[box-shadow,border-color] gap-4"]')
     if len(items) == 0:
         context.log.error(f"{context.request.url} | Cannot find the HTML element")
         return
     for entry in items:
-        url = entry.xpath("./a/@href").get()
+        url = entry.xpath(".//a/@href").get()
         if not url:
             context.log.error(f"{context.request.url} | Cannot find url HTML element")
             return
-        title = entry.xpath("./h3/text()").get()
+        url = urljoin(context.request.loaded_url or context.request.url, url)
+        title = entry.xpath(".//h2/text()").get()
         if not title:
             context.log.error(f"{context.request.url} | Cannot find title HTML element")
             return
         description = entry.xpath(
-            './/div[@class="brxe-cxwyxl brxe-post-excerpt blog-card-excerpt"]/p/text()'
+            './/div[@class="text-muted-foreground text-pretty group-data-[view=list]/blog-posts:order-4 group-data-[view=list]/blog-posts:line-clamp-2 sm:group-data-[view=list]/blog-posts:order-none sm:group-data-[view=list]/blog-posts:col-start-2 sm:group-data-[view=list]/blog-posts:row-start-2 line-clamp-3"]/text()'
         ).get()
-        thumbnail = entry.xpath(".//img/@src").get()
         published = entry.xpath(
-            './/span[@class="brxe-dcuqts brxe-text-basic blog-card-meta"]/text()'
+            './/span[@class="group-data-[view=list]/blog-posts:ml-0 group-data-[view=list]/blog-posts:text-default ml-1"]/text()'
         ).get()
 
         item = Blog(url=url, title=title, category=Category.Blockchain)
         if description:
             item.description = description.strip()
-        if thumbnail:
-            item.thumbnail = thumbnail
         if published:
             published = parse_date(published)
             if published:
