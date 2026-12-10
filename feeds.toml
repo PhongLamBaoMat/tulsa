@@ -332,8 +332,6 @@ rss = [
   { category = "generic", url = "https://blog.paradoxis.nl/feed" },
   { category = "generic", url = "https://blog.pentesterlab.com/feed" },
   { category = "generic", url = "https://blog.perfect.blue/atom.xml" },
-  { category = "generic", url = "https://blog.phylum.io/author/phylum-research-team/rss/" },
-  { category = "generic", url = "https://blog.phylum.io/tag/research/rss/" },
   { category = "generic", url = "https://blog.pridesec.com.br/rss/" },
   { category = "generic", url = "https://blog.pspaul.de/atom.xml" },
   { category = "generic", url = "https://blog.pulsedive.com/tag/threat-intelligence/rss/" },
