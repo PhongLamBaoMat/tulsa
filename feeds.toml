@@ -1141,7 +1141,6 @@ rss = [
   { category = "generic", url = "https://sockpuppets.medium.com/feed" },
   { category = "generic", url = "https://socradar.io/feed/" },
   { category = "generic", url = "https://soez.github.io/feed.xml" },
-  { category = "generic", url = "https://sokarepo.github.io/feed.xml" },
   { category = "generic", url = "https://somedieyoungzz.github.io/feed.xml" },
   { category = "generic", url = "https://something.fromnothing.blog/index.xml" },
   { category = "generic", url = "https://soroush.me/api/rss" },
