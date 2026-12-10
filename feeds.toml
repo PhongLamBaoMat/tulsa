@@ -944,7 +944,7 @@ rss = [
   { category = "generic", url = "https://pengrey.com/posts/index.xml" },
   { category = "generic", url = "https://pentest.blog/feed/" },
   { category = "generic", url = "https://pentestlab.blog/feed/" },
-  { category = "generic", url = "https://penthertz.com/blog/feeds/all.atom.xml" },
+  { category = "generic", url = "https://penthertz.com/blog/feed/" },
   { category = "generic", url = "https://permiso.io/blog/rss.xml" },
   { category = "generic", url = "https://peterjson.medium.com/feed" },
   { category = "generic", url = "https://pfeifferszilard.hu/feed.xml" },
