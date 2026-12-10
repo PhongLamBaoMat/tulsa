@@ -129,7 +129,7 @@ rss = [
   { category = "generic", url = "https://5ec.top/index.xml" },
   { category = "generic", url = "https://5pider.net/blog/rss.xml" },
   { category = "generic", url = "https://5stars217.github.io/feed.xml" },
-  { category = "generic", url = "https://8ksec.io/feed/" },
+  { category = "generic", url = "https://8ksec.io/rss.xml" },
   { category = "generic", url = "https://Rog3rSm1th.github.io/posts/index.xml" },
   { category = "generic", url = "https://Xre0uS.io/posts/index.xml" },
   { category = "generic", url = "https://a-cup-of.coffee/index.xml" },
