@@ -1422,7 +1422,7 @@ rss = [
   { category = "generic", url = "https://www.leviathansecurity.com/blog?format=rss" },
   { category = "generic", url = "https://www.lodsb.com/rss.xml" },
   { category = "generic", url = "https://www.madstacks.dev/feed.xml" },
-  { category = "generic", url = "https://www.magonia.io/rss/" },
+  { category = "generic", url = "https://www.magonia.io/research/rss/" },
   { category = "generic", url = "https://www.malwarebytes.com/blog/feed/index.xml", in_urls = [
     "/threat-intelligence/",
   ] },
