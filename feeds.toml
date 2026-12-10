@@ -1070,7 +1070,6 @@ rss = [
   { category = "generic", url = "https://sethmlarson.dev/feed" },
   { category = "generic", url = "https://sh3llsp4wn.github.io/feed" },
   { category = "generic", url = "https://shellcromancer.io/posts/index.xml" },
-  { category = "generic", url = "https://shells.systems/feed/" },
   { category = "generic", url = "https://shenaniganslabs.io/feed" },
   { category = "generic", url = "https://shishirsubedi.com.np/feed.xml" },
   { category = "generic", url = "https://shorsec.io/feed/" },
