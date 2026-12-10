@@ -539,7 +539,6 @@ rss = [
   { category = "generic", url = "https://doar-e.github.io/feeds/rss.xml" },
   { category = "generic", url = "https://docfate111.github.io/blog/feed.xml" },
   { category = "generic", url = "https://dor00tkit.github.io/Dor00tkit/feed.xml" },
-  { category = "generic", url = "https://doubleagent.net/rss/" },
   { category = "generic", url = "https://douevenknow.us/rss" },
   { category = "generic", url = "https://download.vusec.net/papers/zotero.php?tag=&full=0&format=atom&sort=date" },
   { category = "generic", url = "https://downrightnifty.me/feed" },
