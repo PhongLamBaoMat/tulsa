@@ -515,7 +515,7 @@ rss = [
   { category = "generic", url = "https://decoder.cloud/feed/" },
   { category = "generic", url = "https://defcon.org/defconrss.xml" },
   { category = "generic", url = "https://delroth.net/posts/index.xml" },
-  { category = "generic", url = "https://deluks2006.github.io/index.xml" },
+  { category = "generic", url = "https://deluks2006.github.io/atom.xml" },
   { category = "generic", url = "https://den.dev/index.xml" },
   { category = "generic", url = "https://dennisbabkin.com/blog/rss.xml" },
   { category = "generic", url = "https://denwp.com/rss/" },
