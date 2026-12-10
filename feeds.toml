@@ -374,7 +374,6 @@ rss = [
   { category = "generic", url = "https://blog.sparrrgh.me/feed.xml" },
   { category = "generic", url = "https://blog.spookysec.net/feed.xml" },
   { category = "generic", url = "https://blog.stackaware.com/feed" },
-  { category = "generic", url = "https://blog.stratumsecurity.com/rss/" },
   { category = "generic", url = "https://blog.sunggwanchoi.com/rss/" },
   { category = "generic", url = "https://blog.syss.com/feed.xml" },
   { category = "generic", url = "https://blog.talosintelligence.com/rss/" },
