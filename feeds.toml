@@ -970,7 +970,6 @@ rss = [
   { category = "generic", url = "https://reverse.put.as/index.xml" },
   { category = "generic", url = "https://reversing.software/feed.xml" },
   { category = "generic", url = "https://revflash.medium.com/feed" },
-  { category = "generic", url = "https://reynardsec.com/en/feed/" },
   { category = "generic", url = "https://rezer0dai.github.io/feed.xml" },
   { category = "generic", url = "https://rhinosecuritylabs.com/feed/" },
   { category = "generic", url = "https://ricardojoserf.github.io/feed.xml" },
