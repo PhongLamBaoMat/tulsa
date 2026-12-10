@@ -768,7 +768,6 @@ rss = [
   { category = "generic", url = "https://medium.com/feed/@numencyberlabs" },
   { category = "generic", url = "https://medium.com/feed/@offsecdeer" },
   { category = "generic", url = "https://medium.com/feed/@renwa" },
-  { category = "generic", url = "https://medium.com/feed/haktrak-cybersecurity-squad" },
   { category = "generic", url = "https://medium.com/feed/maverislabs" },
   { category = "generic", url = "https://medium.com/feed/mitre-attack" },
   { category = "generic", url = "https://medium.com/feed/numen-cyber-labs" },
