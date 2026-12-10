@@ -1336,7 +1336,6 @@ rss = [
   { category = "generic", url = "https://www.copetti.org/index.xml" },
   { category = "generic", url = "https://www.corellium.com/blog/tag/mobile/atom.xml" },
   { category = "generic", url = "https://www.crowdfense.com/blog/feed/" },
-  { category = "generic", url = "https://www.cryptic.red/blog-feed.xml" },
   { category = "generic", url = "https://www.ctfiot.com/app/feed" },
   { category = "generic", url = "https://www.ctfiot.com/apt/feed" },
   { category = "generic", url = "https://www.cyber.gov.au/rss/advisories" },
