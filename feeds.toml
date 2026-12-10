@@ -939,7 +939,6 @@ rss = [
   { category = "generic", url = "https://pascscha.ch/weblog/rss/" },
   { category = "generic", url = "https://paulsanders.co.uk/rss/" },
   { category = "generic", url = "https://paulsec.github.io/index.xml" },
-  { category = "generic", url = "https://payatu.com/feed/" },
   { category = "generic", url = "https://pberba.github.io/feed.xml" },
   { category = "generic", url = "https://pengrey.com/posts/index.xml" },
   { category = "generic", url = "https://pentest.blog/feed/" },
