@@ -1304,7 +1304,6 @@ rss = [
   { category = "generic", url = "https://www.assetnote.io/resources/research/rss.xml" },
   { category = "generic", url = "https://www.atredis.com/blog?format=rss" },
   { category = "generic", url = "https://www.attackiq.com/blog/feed/" },
-  { category = "generic", url = "https://www.bigous.me/feed.xml" },
   { category = "generic", url = "https://www.bitdefender.com/nuxt/api/en-us/rss/labs/" },
   { category = "generic", url = "https://www.bitsight.com/blog/rss.xml?field_topics_target_id=496" },
   { category = "generic", url = "https://www.blackhillsinfosec.com/blog/feed/" },
