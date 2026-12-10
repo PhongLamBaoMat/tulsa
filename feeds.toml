@@ -242,7 +242,6 @@ rss = [
   { category = "generic", url = "https://blog.cr.yp.to/feed.application=xml" },
   { category = "generic", url = "https://blog.cryptographyengineering.com/feed/" },
   { category = "generic", url = "https://blog.cryptohack.org/feed.xml" },
-  { category = "generic", url = "https://blog.cyber5w.com/feed.xml" },
   { category = "generic", url = "https://blog.cybershenanigans.space/index.xml" },
   { category = "generic", url = "https://blog.cyphur.com/rss/" },
   { category = "generic", url = "https://blog.deeb.ch/index.xml" },
