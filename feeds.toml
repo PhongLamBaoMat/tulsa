@@ -206,7 +206,6 @@ rss = [
   { category = "generic", url = "https://blas.me/feed.xml" },
   { category = "generic", url = "https://blig.one/feed.xml" },
   { category = "generic", url = "https://blog-en.itochuci.co.jp/feed" },
-  { category = "generic", url = "https://blog-sn1p3r.tech/rss.xml" },
   { category = "generic", url = "https://blog.0daylabs.com/feed.xml" },
   { category = "generic", url = "https://blog.3or.de/feeds/all.atom.xml" },
   { category = "generic", url = "https://blog.abdulrah33m.com/feed/" },
