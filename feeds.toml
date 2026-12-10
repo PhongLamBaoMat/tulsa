@@ -1168,7 +1168,6 @@ rss = [
   { category = "generic", url = "https://voidsec.com/category/blog/feed/" },
   { category = "generic", url = "https://voidstarsec.com/blog/feeds/all.atom.xml" },
   { category = "generic", url = "https://vu.ls/blog/feed.xml" },
-  { category = "generic", url = "https://vul.360.net/feed" },
   { category = "generic", url = "https://vulnerability.blog/feed/" },
   { category = "generic", url = "https://vvx7.io/posts/index.xml" },
   { category = "generic", url = "https://vxrl.medium.com/feed" },
