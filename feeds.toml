@@ -52,7 +52,6 @@ blogspot = [
   { category = "generic", url = "https://www.evil.blog" },
   { category = "generic", url = "https://www.inulledmyself.com" },
   { category = "generic", url = "https://www.inversecos.com" },
-  { category = "generic", url = "https://www.kitploit.com" },
   { category = "generic", url = "https://www.kumar.ninja" },
   { category = "generic", url = "https://www.mannulinux.org" },
   { category = "generic", url = "https://www.mathyvanhoef.com" },
@@ -697,6 +696,7 @@ rss = [
   { category = "generic", url = "https://khronokernel.com/feed.xml" },
   { category = "generic", url = "https://kibty.town/blog.rss" },
   { category = "generic", url = "https://kienmanowar.wordpress.com/feed/" },
+  { category = "generic", url = "https://kitploit.com/rss.xml" },
   { category = "generic", url = "https://kiwidog.me/feed/" },
   { category = "generic", url = "https://klecko.github.io/feed.xml" },
   { category = "generic", url = "https://kleiton0x00.github.io/feed.xml", fix_link = [
