@@ -190,7 +190,6 @@ rss = [
   { category = "generic", url = "https://awakecoding.com/rss.xml" },
   { category = "generic", url = "https://aws.amazon.com/blogs/security/feed/" },
   { category = "generic", url = "https://awsteele.com/feed" },
-  { category = "generic", url = "https://axelarator.github.io/index.xml" },
   { category = "generic", url = "https://azr43lkn1ght.github.io/posts/index.xml" },
   { category = "generic", url = "https://b.27p.de/index.xml" },
   { category = "generic", url = "https://b17fr13nds.github.io/index.xml" },
