@@ -1040,7 +1040,6 @@ rss = [
   { category = "generic", url = "https://rezer0dai.github.io/feed.xml" },
   { category = "generic", url = "https://rhinosecuritylabs.com/feed/" },
   { category = "generic", url = "https://ricardojoserf.github.io/feed.xml" },
-  { category = "generic", url = "https://riccardoancarani.github.io/feed.xml" },
   { category = "generic", url = "https://rift.stacktitan.com/rss/" },
   { category = "generic", url = "https://righteousit.com/feed" },
   { category = "generic", url = "https://rizin.re/index.xml" },
