@@ -1209,7 +1209,6 @@ rss = [
   { category = "generic", url = "https://thetrueartist.co.uk/index.php/feed/" },
   { category = "generic", url = "https://thievi.sh/index.xml" },
   { category = "generic", url = "https://thinkloveshare.com/index.xml" },
-  { category = "generic", url = "https://threatanatomy.io/en/index.xml" },
   { category = "generic", url = "https://threathunt.blog/feed.xml" },
   { category = "generic", url = "https://threatmon.io/category/blog/ai-security/feed/" },
   { category = "generic", url = "https://threatmon.io/category/blog/cyber-threat-landscape/feed/" },
