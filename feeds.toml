@@ -960,6 +960,7 @@ rss = [
   { category = "generic", url = "https://r3v3rs3r.wordpress.com/feed/" },
   { category = "generic", url = "https://raelize.com/index.xml" },
   { category = "generic", url = "https://raesene.github.io/feed.xml" },
+  { category = "generic", url = "https://rafaxlabs.com/feed.xml" },
   { category = "generic", url = "https://raffo24.github.io/feed.xml" },
   { category = "generic", url = "https://rakkhi.substack.com/feed" },
   { category = "generic", url = "https://ramimac.me/feed.xml" },
