@@ -228,7 +228,6 @@ rss = [
   { category = "generic", url = "https://blog.calif.io/feed" },
   { category = "generic", url = "https://blog.cerbero.io/feed" },
   { category = "generic", url = "https://blog.ceriksen.com/feed/" },
-  { category = "generic", url = "https://blog.chebuya.com/index.xml" },
   { category = "generic", url = "https://blog.checkpoint.com/research/feed/" },
   { category = "generic", url = "https://blog.checkpoint.com/security/feed/" },
   { category = "generic", url = "https://blog.checkymander.com/feed.xml" },
