@@ -861,7 +861,6 @@ rss = [
   { category = "generic", url = "https://nyanpasu64.gitlab.io/atom.xml" },
   { category = "generic", url = "https://nyxgeek.wordpress.com/feed/" },
   { category = "generic", url = "https://objective-see.org/rss.xml" },
-  { category = "generic", url = "https://observationsinsecurity.com/feed/" },
   { category = "generic", url = "https://oceanleaf.ch/tag/security/rss/" },
   { category = "generic", url = "https://oddlama.org/rss.xml" },
   { category = "generic", url = "https://oddsolutions.github.io/feed.xml" },
