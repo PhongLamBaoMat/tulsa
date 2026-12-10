@@ -970,8 +970,6 @@ rss = [
   { category = "generic", url = "https://programlife.net/atom.xml" },
   { category = "generic", url = "https://programmingwithstyle.com/index.xml" },
   { category = "generic", url = "https://projectblack.io/blog/rss/" },
-  { category = "generic", url = "https://protectai.com/threat-research/tag/red-teaming/atom.xml" },
-  { category = "generic", url = "https://protectai.com/threat-research/tag/threat-intelligence/atom.xml" },
   { category = "generic", url = "https://pstirparo.ch/index.xml" },
   { category = "generic", url = "https://psytester.github.io/feed.xml" },
   { category = "generic", url = "https://ptr0x1.com/posts/index.xml" },
