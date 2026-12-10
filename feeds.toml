@@ -923,7 +923,6 @@ rss = [
   { category = "generic", url = "https://outpost24.com/blog/category/research-and-threat-intel/feed/" },
   { category = "generic", url = "https://outurnate.com/feeds/feed.xml" },
   { category = "generic", url = "https://overreacted.io/rss.xml" },
-  { category = "generic", url = "https://owasp.org/feed" },
   { category = "generic", url = "https://ozuriexv.github.io/feed.xml" },
   { category = "generic", url = "https://p1tsi.github.io/feed.xml" },
   { category = "generic", url = "https://pacibsp.github.io/feed.xml" },
