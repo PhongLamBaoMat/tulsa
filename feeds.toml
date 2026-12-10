@@ -1099,6 +1099,9 @@ rss = [
   { category = "generic", url = "https://security.lookout.com/threat-intelligence/article/rss.xml" },
   { category = "generic", url = "https://securitycafe.ro/feed/" },
   { category = "generic", url = "https://securitycipher.com/feed/" },
+  { category = "generic", url = "https://securityjoes.com/blog/feed.xml", only_tags = [
+    "Thraet Intelligence",
+  ] },
   { category = "generic", url = "https://securitylab.github.com/advisories/feed.xml" },
   { category = "generic", url = "https://securitylabs.datadoghq.com/rss/feed.xml" },
   { category = "generic", url = "https://securityliterate.com/feed/" },
@@ -1497,7 +1500,6 @@ rss = [
   { category = "generic", url = "https://www.scottbrady91.com/rss.xml" },
   { category = "generic", url = "https://www.scriptalert.one/feed.xml" },
   { category = "generic", url = "https://www.securifera.com/feed/" },
-  { category = "generic", url = "https://www.securityjoes.com/blog-feed.xml" },
   { category = "generic", url = "https://www.sentinelone.com/blog/category/from-the-front-lines/feed/" },
   { category = "generic", url = "https://www.sentinelone.com/labs/feed/" },
   { category = "generic", url = "https://www.seqrite.com/blog/category/technical/feed/" },
