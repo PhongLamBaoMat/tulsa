@@ -335,7 +335,6 @@ rss = [
   { category = "generic", url = "https://blog.securitybreached.org/feed/" },
   { category = "generic", url = "https://blog.securitybreak.io/feed" },
   { category = "generic", url = "https://blog.sekoia.io/category/threat-research/feed/" },
-  { category = "generic", url = "https://blog.shakeylabs.com/rss/" },
   { category = "generic", url = "https://blog.shodan.io/rss/" },
   { category = "generic", url = "https://blog.sicuranext.com/rss/" },
   { category = "generic", url = "https://blog.siddarthadukia.com/feed.xml" },
