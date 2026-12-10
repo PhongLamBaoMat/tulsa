@@ -352,7 +352,6 @@ rss = [
   { category = "generic", url = "https://blog.thalium.re/index.xml" },
   { category = "generic", url = "https://blog.thc.org/rss.xml" },
   { category = "generic", url = "https://blog.the.al/feed.xml" },
-  { category = "generic", url = "https://blog.thinkst.com/feed" },
   { category = "generic", url = "https://blog.timschumi.net/feed.xml" },
   { category = "generic", url = "https://blog.torproject.org/feed.xml" },
   { category = "generic", url = "https://blog.trailofbits.com/feed/" },
