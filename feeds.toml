@@ -863,7 +863,6 @@ rss = [
   { category = "generic", url = "https://msm.lt/index.xml" },
   { category = "generic", url = "https://mssec.wordpress.com/feed/" },
   { category = "generic", url = "https://muha2xmad.github.io/feed.xml" },
-  { category = "generic", url = "https://n0debreak.com/feed/" },
   { category = "generic", url = "https://n0psn0ps.github.io/atom.xml" },
   { category = "generic", url = "https://n1ght-w0lf.github.io/feed.xml" },
   { category = "generic", url = "https://n4r1b.com/posts/index.xml" },
