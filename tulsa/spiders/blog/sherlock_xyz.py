@@ -17,12 +17,12 @@ class SherlockXyzSpider(Spider):
 
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]
-        return await super().run(["https://www.sherlock.xyz/blog"])
+        return await super().run(["https://sherlock.xyz/blog?category=research"])
 
     @staticmethod
     async def default_request_handler(context: ParselCrawlingContext):
         items = context.selector.xpath(
-            '//div[@role="listitem" and @class="blog-card-wrapper w-dyn-item"]'
+            '//div[@role="listitem" and @class="blog26_item w-dyn-item"]'
         )
 
         if len(items) == 0:
@@ -30,7 +30,7 @@ class SherlockXyzSpider(Spider):
             return
 
         for entry in items:
-            title = entry.xpath('.//p[@class="blog-card-title"]/text()').get()
+            title = entry.xpath('.//h3/text()').get()
             if not title:
                 context.log.error(
                     f"{context.request.url} | Cannot find title HTML element"
@@ -43,13 +43,10 @@ class SherlockXyzSpider(Spider):
                 )
                 continue
             url = urljoin(context.request.loaded_url or context.request.url, url)
-            published = entry.xpath('.//p[@class="blog-card-date"]/text()').get()
-            description = entry.xpath('.//p[@class="blog-card-summary"]/text()').get()
+            published = entry.xpath('.//p[@class="ed-small ed-c-muted"]/text()').get()
             thumbnail = entry.xpath(".//img/@src").get()
 
             item = Blog(url=url, title=title)
-            if description:
-                item.description = description
             if thumbnail:
                 item.thumbnail = thumbnail
             if published:
