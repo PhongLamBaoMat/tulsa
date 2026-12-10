@@ -12,28 +12,9 @@ from tulsa.helpers import parse_date
 from tulsa.models import Blog
 
 
-async def bypass_redirect(context: ParselCrawlingContext):
-    body = (await context.http_response.read()).decode()
-    match = re.search(r"document\.cookie=\"([=\w]+)\"", body, re.MULTILINE)
-    if match:
-        cookie = match.group(1)
-        await context.add_requests(
-            [
-                Request.from_url(
-                    context.request.url,
-                    headers={"Cookie": cookie, "Referer": context.request.url},
-                    use_extended_unique_key=True,
-                )
-            ]
-        )
-    else:
-        context.log.error(f"{context.request.url} | Cannot find cookie")
-
-
 class ViettelSecurityResearchSpider(Spider):
     def __init__(self) -> None:
         super().__init__(default_request_handler=self.default_request_handler)
-        self.router._handlers_by_label["bypass_redirect"] = bypass_redirect  # pyright: ignore [reportPrivateUsage]
 
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]
@@ -41,7 +22,6 @@ class ViettelSecurityResearchSpider(Spider):
             [
                 Request.from_url(
                     "https://viettelsecurity.com/vi/nghien-cuu-chuyen-sau/",
-                    label="bypass_redirect",
                 )
             ]
         )
@@ -88,7 +68,6 @@ class ViettelSecurityResearchSpider(Spider):
 class ViettelSecurityReportSpider(Spider):
     def __init__(self) -> None:
         super().__init__(default_request_handler=self.default_request_handler)
-        self.router._handlers_by_label["bypass_redirect"] = bypass_redirect  # pyright: ignore [reportPrivateUsage]
 
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]
@@ -96,7 +75,6 @@ class ViettelSecurityReportSpider(Spider):
             [
                 Request.from_url(
                     "https://viettelsecurity.com/vi/resource-report/",
-                    label="bypass_redirect",
                 )
             ]
         )
