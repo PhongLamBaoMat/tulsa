@@ -1178,7 +1178,6 @@ rss = [
   { category = "generic", url = "https://v-v.space/atom.xml" },
   { category = "generic", url = "https://v1k1ngfr.github.io/feed.xml" },
   { category = "generic", url = "https://v3ded.github.io/feed.xml" },
-  { category = "generic", url = "https://v3rtigo.org/index.xml" },
   { category = "generic", url = "https://vaktibabat.github.io/feed.xml" },
   { category = "generic", url = "https://valsamaras.medium.com/feed" },
   { category = "generic", url = "https://vandanpathak.com/feed/" },
