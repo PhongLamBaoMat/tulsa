@@ -602,7 +602,6 @@ rss = [
   { category = "generic", url = "https://hacksys.io/rss/feed.xml", in_urls = [
     "/blogs/",
   ] },
-  { category = "generic", url = "https://hacktus.tech/rss.xml" },
   { category = "generic", url = "https://hackyboiz.github.io/rss2.xml", only_tags = [
     "1day1line",
     "research",
