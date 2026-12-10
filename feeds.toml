@@ -154,7 +154,6 @@ rss = [
   { category = "generic", url = "https://alexfrancow.github.io/feed.xml" },
   { category = "generic", url = "https://alexplaskett.github.io/feed" },
   { category = "generic", url = "https://alfiecg.uk/feed.xml" },
-  { category = "generic", url = "https://alice.climent-pommeret.red/index.xml" },
   { category = "generic", url = "https://allelesecurity.com/feed/" },
   { category = "generic", url = "https://alsultani.me/feed.xml" },
   { category = "generic", url = "https://amalmurali.me/index.xml" },
