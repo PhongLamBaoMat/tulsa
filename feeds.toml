@@ -1371,7 +1371,6 @@ rss = [
   { category = "generic", url = "https://www.evilsocket.net/atom.xml" },
   { category = "generic", url = "https://www.flashback.sh/blog?format=rss" },
   { category = "generic", url = "https://www.floyd.ch/?feed=rss2" },
-  { category = "generic", url = "https://www.fogsecurity.io/blog/rss.xml" },
   { category = "generic", url = "https://www.foo.be/feed.xml" },
   { category = "generic", url = "https://www.gdatasoftware.com/blog/rss.xml" },
   { category = "generic", url = "https://www.genians.co.kr/blog/threat_intelligence/rss.xml" },
