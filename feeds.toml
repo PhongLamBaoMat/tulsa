@@ -762,7 +762,6 @@ rss = [
   { category = "generic", url = "https://medium.com/feed/@delivrto" },
   { category = "generic", url = "https://medium.com/feed/@enki-techblog" },
   { category = "generic", url = "https://medium.com/feed/@gunthertrigger" },
-  { category = "generic", url = "https://medium.com/feed/@harsh8v" },
   { category = "generic", url = "https://medium.com/feed/@knownsec404team" },
   { category = "generic", url = "https://medium.com/feed/@networksecurity" },
   { category = "generic", url = "https://medium.com/feed/@numencyberlabs" },
