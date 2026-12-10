@@ -262,7 +262,6 @@ rss = [
   { category = "generic", url = "https://blog.exodusintel.com/category/general-research/feed/" },
   { category = "generic", url = "https://blog.exodusintel.com/category/other/feed/" },
   { category = "generic", url = "https://blog.exodusintel.com/category/vulnerability-analysis/feed/" },
-  { category = "generic", url = "https://blog.exploit.org/rss/" },
   { category = "generic", url = "https://blog.fadyothman.com/feed" },
   { category = "generic", url = "https://blog.fazect.com/rss.xml" },
   { category = "generic", url = "https://blog.flanker017.me/feed/" },
