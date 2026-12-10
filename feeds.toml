@@ -929,7 +929,6 @@ rss = [
   { category = "generic", url = "https://pwn.win/feed.xml" },
   { category = "generic", url = "https://pwner.gg/index.xml" },
   { category = "generic", url = "https://pwning.systems/index.xml" },
-  { category = "generic", url = "https://pwning.tech/rss/" },
   { category = "generic", url = "https://pylos.co/feed/" },
   { category = "generic", url = "https://qriousec.github.io/index.xml" },
   { category = "generic", url = "https://quointelligence.eu/category/blog/feed/" },
