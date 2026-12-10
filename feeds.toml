@@ -260,7 +260,6 @@ rss = [
   { category = "generic", url = "https://blog.flanker017.me/feed/" },
   { category = "generic", url = "https://blog.flomb.net/index.xml" },
   { category = "generic", url = "https://blog.fndsec.net/feed/" },
-  { category = "generic", url = "https://blog.foxio.io/feed" },
   { category = "generic", url = "https://blog.fraktal.fi/feed" },
   { category = "generic", url = "https://blog.gitguardian.com/tag/security-research/rss/" },
   { category = "generic", url = "https://blog.google/security/rss/" },
