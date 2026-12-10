@@ -480,7 +480,6 @@ rss = [
   { category = "generic", url = "https://ctf.re/feed.xml" },
   { category = "generic", url = "https://ctrsec.io/feed.xml" },
   { category = "generic", url = "https://cutesmilee.github.io/feed.xml" },
-  { category = "generic", url = "https://cvereports.com/rss/" },
   { category = "generic", url = "https://cxiao.net/posts/index.xml" },
   { category = "generic", url = "https://cybenari.com/blog-feed.xml" },
   { category = "generic", url = "https://cybercat.institute/feed.xml" },
