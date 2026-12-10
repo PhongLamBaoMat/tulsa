@@ -646,6 +646,7 @@ rss = [
   { category = "generic", url = "https://hardenedvault.net/blog/index.xml" },
   { category = "generic", url = "https://harfanglab.io/insidethelab/feed/" },
   { category = "generic", url = "https://hatless1der.com/feed/" },
+  { category = "generic", url = "https://haxrob.net/rss.xml" },
   { category = "generic", url = "https://haxx.in/index.xml" },
   { category = "generic", url = "https://haymiz.dev/feed.xml" },
   { category = "generic", url = "https://hazanasec.github.io/feed.xml" },
