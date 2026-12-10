@@ -65,7 +65,6 @@ blogspot = [
   { category = "generic", url = "https://zerosum0x0.blogspot.com" },
 ]
 rss = [
-  { category = "blockchain", url = "https://ackee.xyz/blog/feed/" },
   { category = "blockchain", url = "https://assume-breach.medium.com/feed" },
   { category = "blockchain", url = "https://blog.chainlight.io/feed" },
   { category = "blockchain", url = "https://blog.decurity.io/feed" },
