@@ -223,7 +223,6 @@ rss = [
   { category = "generic", url = "https://blog.attaxa.com/rss.xml" },
   { category = "generic", url = "https://blog.attify.com/rss/" },
   { category = "generic", url = "https://blog.back.engineering/posts/index.xml" },
-  { category = "generic", url = "https://blog.beetles.io/rss/" },
   { category = "generic", url = "https://blog.bitsadmin.com/feed.xml" },
   { category = "generic", url = "https://blog.blacklanternsecurity.com/feed" },
   { category = "generic", url = "https://blog.calif.io/feed" },
