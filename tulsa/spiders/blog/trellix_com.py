@@ -22,7 +22,7 @@ class TrellixComSpider(Spider):
         return await super().run(
             [
                 Request.from_url(
-                    "https://www.trellix.com/corpcomsvc/topicslisting?q=&newsPagePath=%2Fcontent%2Fmainsite%2Fen-us%2Fblogs%2Fresearch&_=1732419614544",
+                    "https://www.trellix.com/corpcomsvc/topicslisting?q=&newsPagePath=%2Fcontent%2Fmainsite%2Fen%2Fblogs%2Fresearch",
                 ),
             ]
         )
