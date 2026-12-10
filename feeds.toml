@@ -403,7 +403,6 @@ rss = [
   { category = "generic", url = "https://blog.z-labs.eu/feed.xml" },
   { category = "generic", url = "https://blog.zapb.de/rss.xml" },
   { category = "generic", url = "https://blog.zsec.uk/rss/" },
-  { category = "generic", url = "https://blogs.infoblox.com/category/threat-intelligence/feed/" },
   { category = "generic", url = "https://blogs.jpcert.or.jp/en/atom.xml" },
   { category = "generic", url = "https://blogs.juniper.net/threat-research/feed" },
   { category = "generic", url = "https://blogs.oracle.com/linux/rss" },
