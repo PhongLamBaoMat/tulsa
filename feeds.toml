@@ -730,7 +730,6 @@ rss = [
   { category = "generic", url = "https://khronokernel.com/feed.xml" },
   { category = "generic", url = "https://kibty.town/blog.rss" },
   { category = "generic", url = "https://kienmanowar.wordpress.com/feed/" },
-  { category = "generic", url = "https://killrbunn3.com/category/blog/feed/" },
   { category = "generic", url = "https://kiwidog.me/feed/" },
   { category = "generic", url = "https://klecko.github.io/feed.xml" },
   { category = "generic", url = "https://kleiton0x00.github.io/feed.xml", fix_link = [
