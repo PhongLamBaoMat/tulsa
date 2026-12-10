@@ -763,7 +763,7 @@ rss = [
     "security research",
   ] },
   { category = "generic", url = "https://levelblue.com/blogs/spiderlabs-blog/rss.xml" },
-  { category = "generic", url = "https://lief.re/index.xml" },
+  { category = "generic", url = "https://lief.re/blog/index.xml" },
   { category = "generic", url = "https://little-canada.org/feeds/output/applesecurityresearch.rss" },
   { category = "generic", url = "https://little-canada.org/feeds/output/exploitsforsale.rss" },
   { category = "generic", url = "https://little-canada.org/feeds/output/jprx.rss" },
