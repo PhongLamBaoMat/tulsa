@@ -1255,7 +1255,6 @@ rss = [
   { category = "generic", url = "https://vul.360.net/feed" },
   { category = "generic", url = "https://vulnerability.blog/feed/" },
   { category = "generic", url = "https://vvx7.io/posts/index.xml" },
-  { category = "generic", url = "https://vxdb.sh/rss/" },
   { category = "generic", url = "https://vxrl.medium.com/feed" },
   { category = "generic", url = "https://w1redch4d.github.io/index.xml" },
   { category = "generic", url = "https://wafflesexploits.github.io/feed.xml" },
