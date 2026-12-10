@@ -353,7 +353,6 @@ rss = [
   { category = "generic", url = "https://blog.trailofbits.com/feed/" },
   { category = "generic", url = "https://blog.tyage.net/index.xml" },
   { category = "generic", url = "https://blog.unpac.me/rss/" },
-  { category = "generic", url = "https://blog.usamav.dev/rss.xml" },
   { category = "generic", url = "https://blog.vibri.us/feed.xml" },
   { category = "generic", url = "https://blog.videah.net/atom.xml" },
   { category = "generic", url = "https://blog.vidocsecurity.com/atom" },
