@@ -498,7 +498,6 @@ rss = [
   { category = "generic", url = "https://cyllective.com/blog/feed.xml" },
   { category = "generic", url = "https://d01a.github.io/index.xml" },
   { category = "generic", url = "https://d3ext.github.io/feed.xml" },
-  { category = "generic", url = "https://d4mianwayne.github.io/index.xml" },
   { category = "generic", url = "https://daeken.svbtle.com/feed" },
   { category = "generic", url = "https://dalpix.com/rss.xml" },
   { category = "generic", url = "https://danaepp.com/feed" },
