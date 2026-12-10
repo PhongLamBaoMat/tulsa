@@ -942,7 +942,6 @@ rss = [
   { category = "generic", url = "https://payatu.com/feed/" },
   { category = "generic", url = "https://pberba.github.io/feed.xml" },
   { category = "generic", url = "https://pengrey.com/posts/index.xml" },
-  { category = "generic", url = "https://pentera.io/blog/cybersecurity-research/feed/" },
   { category = "generic", url = "https://pentest.blog/feed/" },
   { category = "generic", url = "https://pentestlab.blog/feed/" },
   { category = "generic", url = "https://penthertz.com/blog/feeds/all.atom.xml" },
