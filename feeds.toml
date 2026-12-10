@@ -211,7 +211,6 @@ rss = [
   { category = "generic", url = "https://blog.0daylabs.com/feed.xml" },
   { category = "generic", url = "https://blog.3or.de/feeds/all.atom.xml" },
   { category = "generic", url = "https://blog.abdulrah33m.com/feed/" },
-  { category = "generic", url = "https://blog.aermored.com/index.xml" },
   { category = "generic", url = "https://blog.agood.cloud/index.xml" },
   { category = "generic", url = "https://blog.ajxchapman.com/feed.xml" },
   { category = "generic", url = "https://blog.amberwolf.com/blog/index.xml" },
