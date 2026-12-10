@@ -275,7 +275,7 @@ rss = [
   { category = "generic", url = "https://blog.elmo.sg/feed.xml" },
   { category = "generic", url = "https://blog.ethiack.com/blog/atom.xml" },
   { category = "generic", url = "https://blog.evanottinger.com/rss.xml" },
-  { category = "generic", url = "https://blog.exatrack.com/index.xml" },
+  { category = "generic", url = "https://exatrack.com/rss.xml" },
   { category = "generic", url = "https://blog.exodusintel.com/category/exploit-techniques/feed/" },
   { category = "generic", url = "https://blog.exodusintel.com/category/general-research/feed/" },
   { category = "generic", url = "https://blog.exodusintel.com/category/other/feed/" },
