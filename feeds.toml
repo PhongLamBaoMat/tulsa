@@ -1204,7 +1204,6 @@ rss = [
   { category = "generic", url = "https://theepicpowner.gitlab.io/feed.xml" },
   { category = "generic", url = "https://theevilbit.github.io/posts/index.xml" },
   { category = "generic", url = "https://thefrogsec.github.io/atom.xml" },
-  { category = "generic", url = "https://themittenmac.com/feed/" },
   { category = "generic", url = "https://theori.io/blog/rss" },
   { category = "generic", url = "https://therealunicornsecurity.github.io/feed.xml" },
   { category = "generic", url = "https://thetrueartist.co.uk/index.php/feed/" },
