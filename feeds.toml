@@ -1269,7 +1269,6 @@ rss = [
   { category = "generic", url = "https://www.cloudsek.com/blog/rss.xml" },
   { category = "generic", url = "https://www.cobalt.io/blog/rss.xml" },
   { category = "generic", url = "https://www.cobaltstrike.com/feed" },
-  { category = "generic", url = "https://www.code-intelligence.com/blog/tag/security-testing/atom.xml" },
   { category = "generic", url = "https://www.copetti.org/index.xml" },
   { category = "generic", url = "https://www.corellium.com/blog/tag/mobile/atom.xml" },
   { category = "generic", url = "https://www.crowdfense.com/blog/feed/" },
