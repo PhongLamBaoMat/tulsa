@@ -465,7 +465,6 @@ rss = [
   { category = "generic", url = "https://colinoflynn.com/feed/" },
   { category = "generic", url = "https://comsec.ethz.ch/feed/" },
   { category = "generic", url = "https://conduition.io/rss2.xml" },
-  { category = "generic", url = "https://connorjaydunn.github.io/blog/posts/index.xml" },
   { category = "generic", url = "https://connormcgarr.github.io/feed.xml" },
   { category = "generic", url = "https://content.positive.security/rss.xml" },
   { category = "generic", url = "https://cornerpirate.com/feed/" },
