@@ -1499,7 +1499,6 @@ rss = [
   { category = "generic", url = "https://www.scottbrady91.com/rss.xml" },
   { category = "generic", url = "https://www.scriptalert.one/feed.xml" },
   { category = "generic", url = "https://www.securifera.com/feed/" },
-  { category = "generic", url = "https://www.sentinelone.com/blog/category/from-the-front-lines/feed/" },
   { category = "generic", url = "https://www.sentinelone.com/labs/feed/" },
   { category = "generic", url = "https://www.seqrite.com/blog/category/technical/feed/" },
   { category = "generic", url = "https://www.serializing.me/post/index.xml" },
