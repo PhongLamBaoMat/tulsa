@@ -450,7 +450,7 @@ rss = [
   { category = "generic", url = "https://clement.notin.org/feed.xml" },
   { category = "generic", url = "https://clo.ng/index.xml" },
   { category = "generic", url = "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/" },
-  { category = "generic", url = "https://cloudbrothers.info/en/posts/index.xml" },
+  { category = "generic", url = "https://cloudbrothers.info/index.xml" },
   { category = "generic", url = "https://cloudsecurityalliance.org/feed" },
   { category = "generic", url = "https://cocomelonc.github.io/feed.xml" },
   { category = "generic", url = "https://code-white.com/blog/index.xml" },
