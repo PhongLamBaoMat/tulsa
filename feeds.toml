@@ -294,7 +294,6 @@ rss = [
   { category = "generic", url = "https://blog.netlab.360.com/rss/" },
   { category = "generic", url = "https://blog.neuvik.com/feed" },
   { category = "generic", url = "https://blog.nietaanraken.nl/feed" },
-  { category = "generic", url = "https://blog.noah.360.net/rss/" },
   { category = "generic", url = "https://blog.nody.cc/index.xml" },
   { category = "generic", url = "https://blog.nviso.eu/feed/" },
   { category = "generic", url = "https://blog.openthreatresearch.com/rss/" },
