@@ -1489,7 +1489,7 @@ rss = [
   { category = "generic", url = "https://www.redthreatsec.com/blog?format=rss" },
   { category = "generic", url = "https://www.resecurity.com/feed" },
   { category = "generic", url = "https://www.reversetactics.com/index.xml" },
-  { category = "generic", url = "https://www.richardosgood.com/index.xml" },
+  { category = "generic", url = "https://www.richardosgood.com/atom.xml" },
   { category = "generic", url = "https://www.robertdemeyer.com/blog-feed.xml" },
   { category = "generic", url = "https://www.robertxiao.ca/feed/" },
   { category = "generic", url = "https://www.romainthomas.fr/index.xml" },
