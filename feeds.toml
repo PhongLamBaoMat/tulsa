@@ -1562,7 +1562,6 @@ rss = [
   { category = "generic", url = "https://xybytes.com/feed.xml" },
   { category = "generic", url = "https://xz.aliyun.com/feed" },
   { category = "generic", url = "https://y4tacker.github.io/atom.xml" },
-  { category = "generic", url = "https://y4y.space/feed/" },
   { category = "generic", url = "https://yl-labs.github.io/feed.xml" },
   { category = "generic", url = "https://ynwarcs.github.io/feed.xml" },
   { category = "generic", url = "https://yogehi.github.io/feed.xml" },
