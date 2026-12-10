@@ -409,7 +409,6 @@ rss = [
   { category = "generic", url = "https://blogs.vmware.com/security/threat-analysis-unit/feed" },
   { category = "generic", url = "https://bohops.com/feed/" },
   { category = "generic", url = "https://bonsembiante.hashnode.dev/rss.xml" },
-  { category = "generic", url = "https://boostsecurity.io/blog/tag/blog-articles/rss.xml" },
   { category = "generic", url = "https://bor.hashnode.dev/rss.xml" },
   { category = "generic", url = "https://boredpentester.com/feed/" },
   { category = "generic", url = "https://boschko.ca/rss/" },
