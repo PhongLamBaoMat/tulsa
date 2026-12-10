@@ -703,7 +703,7 @@ rss = [
   { category = "generic", url = "https://jfrog.com/blog/category/security-and-devsecops/feed/" },
   { category = "generic", url = "https://jhalon.github.io/feed.xml" },
   { category = "generic", url = "https://jhftss.github.io/feed.xml" },
-  { category = "generic", url = "https://jineeshak.github.io/feed.xml" },
+  { category = "generic", url = "https://jineeshak.github.io/rss.xml" },
   { category = "generic", url = "https://joaxcar.com/blog/feed/" },
   { category = "generic", url = "https://joev.dev/feed.rss" },
   { category = "generic", url = "https://johnfitz.me/feed/" },
