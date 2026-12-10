@@ -1127,7 +1127,7 @@ rss = [
   { category = "generic", url = "https://sillywa.re/index.xml" },
   { category = "generic", url = "https://simondotsh.com/feed.xml" },
   { category = "generic", url = "https://simulatedattack.com/feed/" },
-  { category = "generic", url = "https://sinn.io/rss/" },
+  { category = "generic", url = "https://sinn.io/rss.xml" },
   { category = "generic", url = "https://skii.dev/rss/" },
   { category = "generic", url = "https://skii.dev/rss/" },
   { category = "generic", url = "https://skr1x.github.io/feed.xml" },
