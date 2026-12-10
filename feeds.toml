@@ -309,7 +309,6 @@ rss = [
   { category = "generic", url = "https://blog.randorisec.fr/index.xml" },
   { category = "generic", url = "https://blog.rapid7.com/tag/research/rss/" },
   { category = "generic", url = "https://blog.rapid7.com/tag/vulnerability-disclosure/rss/" },
-  { category = "generic", url = "https://blog.razzsecurity.com/feed/" },
   { category = "generic", url = "https://blog.recurity-labs.com/atom.xml" },
   { category = "generic", url = "https://blog.redteam-pentesting.de/posts/index.xml" },
   { category = "generic", url = "https://blog.reodus.com/index.xml" },
