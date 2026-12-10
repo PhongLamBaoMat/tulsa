@@ -337,7 +337,6 @@ rss = [
   { category = "generic", url = "https://blog.pridesec.com.br/rss/" },
   { category = "generic", url = "https://blog.pspaul.de/atom.xml" },
   { category = "generic", url = "https://blog.pulsedive.com/tag/threat-intelligence/rss/" },
-  { category = "generic", url = "https://blog.pwnedlabs.io/rss.xml" },
   { category = "generic", url = "https://blog.pyn3rd.com/atom.xml" },
   { category = "generic", url = "https://blog.quarkslab.com/feeds/all.rss.xml" },
   { category = "generic", url = "https://blog.r0rt1z2.com/rss.xml" },
