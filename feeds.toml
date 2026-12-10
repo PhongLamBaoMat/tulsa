@@ -805,7 +805,6 @@ rss = [
   { category = "generic", url = "https://microsoftedge.github.io/edgevr/feed.xml" },
   { category = "generic", url = "https://mikko-kenttala.medium.com/feed" },
   { category = "generic", url = "https://minder-security.ghost.io/rss/" },
-  { category = "generic", url = "https://mjg59.dreamwidth.org/data/rss" },
   { category = "generic", url = "https://modexp.wordpress.com/feed/" },
   { category = "generic", url = "https://modzero.com/en/blog/index.xml" },
   { category = "generic", url = "https://mohitdabas.wordpress.com/feed/" },
