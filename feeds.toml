@@ -798,7 +798,6 @@ rss = [
   { category = "generic", url = "https://memn0ps.github.io/index.xml" },
   { category = "generic", url = "https://memorycorruption.net/index.xml" },
   { category = "generic", url = "https://meterpreter.org/feed/" },
-  { category = "generic", url = "https://mgeeky.tech/feed/" },
   { category = "generic", url = "https://miaotony.xyz/atom.xml" },
   { category = "generic", url = "https://michalkoczwara.substack.com/feed" },
   { category = "generic", url = "https://microsoftedge.github.io/edgevr/feed.xml" },
