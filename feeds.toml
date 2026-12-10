@@ -1135,7 +1135,6 @@ rss = [
   { category = "generic", url = "https://slack.engineering/tags/security/feed/" },
   { category = "generic", url = "https://slava-moskvin.medium.com/feed" },
   { category = "generic", url = "https://slavamoskvin.com/index.xml" },
-  { category = "generic", url = "https://slcyber.io/feed/" },
   { category = "generic", url = "https://smart7.in/feed.xml" },
   { category = "generic", url = "https://smlx.dev/index.xml" },
   { category = "generic", url = "https://snikt.net/categories/security/index.xml" },
