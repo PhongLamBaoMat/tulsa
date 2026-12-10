@@ -1405,7 +1405,6 @@ rss = [
   ] },
   { category = "generic", url = "https://www.intruder.io/research/rss.xml" },
   { category = "generic", url = "https://www.invicti.com/blog/security-labs/rss.xml" },
-  { category = "generic", url = "https://www.invictus-ir.com/news/rss.xml" },
   { category = "generic", url = "https://www.ioactive.com/feed/", only_tags = [
     "RESEARCH",
   ] },
