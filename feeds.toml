@@ -472,7 +472,6 @@ rss = [
   { category = "generic", url = "https://den.dev/index.xml" },
   { category = "generic", url = "https://dennisbabkin.com/blog/rss.xml" },
   { category = "generic", url = "https://denwp.com/rss/" },
-  { category = "generic", url = "https://dergipark.org.tr/en/pub/ijiss/rss/lastissue/en" },
   { category = "generic", url = "https://detect.fyi/feed" },
   { category = "generic", url = "https://devco.re/rss" },
   { category = "generic", url = "https://develbranch.com/rss-feed.xml" },
