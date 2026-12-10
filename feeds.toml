@@ -754,7 +754,6 @@ rss = [
   { category = "generic", url = "https://labs.taszk.io/index.xml" },
   { category = "generic", url = "https://labs.watchtowr.com/rss/" },
   { category = "generic", url = "https://labs.yarix.com/feed/" },
-  { category = "generic", url = "https://laburity.com/feed/" },
   { category = "generic", url = "https://lalloh.github.io/index.xml" },
   { category = "generic", url = "https://landaire.net/atom.xml" },
   { category = "generic", url = "https://letsencrypt.org/feed.xml" },
