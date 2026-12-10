@@ -914,7 +914,6 @@ rss = [
   { category = "generic", url = "https://portswigger.net/research/rss" },
   { category = "generic", url = "https://post-cyberlabs.github.io/Offensive-security-publications/index.xml" },
   { category = "generic", url = "https://posts.bluraven.io/feed" },
-  { category = "generic", url = "https://posts.redteamtacticsacademy.com/feed" },
   { category = "generic", url = "https://practicalsecurityanalytics.com/feed/" },
   { category = "generic", url = "https://praydog.com/feed.xml" },
   { category = "generic", url = "https://prii308.github.io/feed.xml" },
