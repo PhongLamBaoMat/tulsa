@@ -561,7 +561,6 @@ rss = [
   { category = "generic", url = "https://g3tsyst3m.github.io/feed.xml" },
   { category = "generic", url = "https://gabrieldurdiak.github.io/feed" },
   { category = "generic", url = "https://gatari.dev/index.xml" },
-  { category = "generic", url = "https://gccybermonks.com/index.xml" },
   { category = "generic", url = "https://gerbsec.com/feed.xml" },
   { category = "generic", url = "https://gergelykalman.com/feeds/all.atom.xml" },
   { category = "generic", url = "https://gfw.report/index.xml" },
