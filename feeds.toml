@@ -676,7 +676,7 @@ rss = [
   { category = "generic", url = "https://infosec.rm-it.de/feed/" },
   { category = "generic", url = "https://insecuremode.com/feed.xml" },
   { category = "generic", url = "https://insights.sei.cmu.edu/blog/feeds/topic/certcc/atom/" },
-  { category = "generic", url = "https://insinuator.net/feed/" },
+  { category = "generic", url = "https://insinuator.net/index.xml" },
   { category = "generic", url = "https://int0xcc.svbtle.com/feed" },
   { category = "generic", url = "https://intezer.com/feed/" },
   { category = "generic", url = "https://invlpg.dev/index.xml" },
