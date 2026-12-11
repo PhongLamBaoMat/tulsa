@@ -1,4 +1,3 @@
-import re
 from datetime import datetime
 from time import mktime
 from typing import override
