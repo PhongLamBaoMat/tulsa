@@ -35,13 +35,13 @@ class OpenSecurityTraining2Spider(Spider):
             # This isn't an article
             if title == "YOUR CLASS HERE!":
                 continue
-            url = entry.xpath("./a/@href").get()
+            url = entry.xpath(".//a/@href").get()
             if not url:
                 context.log.error(f"{context.request.url} | Cannot find url HTML")
                 continue
             url = urljoin(context.request.loaded_url or context.request.url, url)
             published = entry.xpath(
-                './/div[@class="course-date localized_datetime"]/@data-datetime'
+                './/span[@class="localized_datetime"]/@data-datetime'
             ).get()
             thumbnail = entry.xpath('.//div[@class="cover-image"]/img/@src').get()
 
