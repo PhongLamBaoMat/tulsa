@@ -129,6 +129,7 @@ rss = [
   { category = "generic", url = "https://aadinternals.com/index.xml" },
   { category = "generic", url = "https://abdilahrf.github.io/feed.xml" },
   { category = "generic", url = "https://abrahack.com/index.xml" },
+  { category = "generic", url = "https://academy.macseclabs.com/research/feed.xml" },
   { category = "generic", url = "https://accessvector.net/rss.xml" },
   { category = "generic", url = "https://adam-p.ca/blog/feed.xml" },
   { category = "generic", url = "https://adamdoupe.com/atom.xml" },
