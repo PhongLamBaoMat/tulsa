@@ -1090,7 +1090,6 @@ rss = [
   { category = "generic", url = "https://tandasat.github.io/blog/feed.xml" },
   { category = "generic", url = "https://tantosec.com/blog/index.xml" },
   { category = "generic", url = "https://tastypepperoni.medium.com/feed" },
-  { category = "generic", url = "https://tbhaxor.com/rss/" },
   { category = "generic", url = "https://tbt.qkation.com/atom.xml" },
   { category = "generic", url = "https://tdot.fish/feed.xml" },
   { category = "generic", url = "https://team-atlanta.github.io/blog/index.xml" },
