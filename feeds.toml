@@ -267,7 +267,6 @@ rss = [
   { category = "generic", url = "https://blog.google/security/rss/" },
   { category = "generic", url = "https://blog.hboeck.de/feeds/index.rss2" },
   { category = "generic", url = "https://blog.hopefullyuseful.com/index.xml" },
-  { category = "generic", url = "https://blog.hrncirik.net/atom.xml" },
   { category = "generic", url = "https://blog.huli.tw/atom-en.xml" },
   { category = "generic", url = "https://blog.impalabs.com/feed.xml" },
   { category = "generic", url = "https://blog.includesecurity.com/feed/" },
