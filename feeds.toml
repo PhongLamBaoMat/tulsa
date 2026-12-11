@@ -1330,7 +1330,6 @@ rss = [
   { category = "generic", url = "https://www.matteomalvica.com/index.xml" },
   { category = "generic", url = "https://www.maverits.com/blog-feed.xml" },
   { category = "generic", url = "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/feed/" },
-  { category = "generic", url = "https://www.mdsec.co.uk/category/activebreach/feed/" },
   { category = "generic", url = "https://www.metabaseq.com/feed/" },
   { category = "generic", url = "https://www.michalos.net/feed/" },
   { category = "generic", url = "https://www.microsoft.com/en-us/security/blog/content-type/best-practices/feed/" },
