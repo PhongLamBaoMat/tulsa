@@ -579,7 +579,6 @@ rss = [
   { category = "generic", url = "https://gum3t.xyz/atom.xml" },
   { category = "generic", url = "https://h0mbre.github.io/feed" },
   { category = "generic", url = "https://hack.lu/feed.xml" },
-  { category = "generic", url = "https://hackandhide.com/feed/" },
   { category = "generic", url = "https://hackcommander.github.io/feed.xml" },
   { category = "generic", url = "https://hackcompute.com/rss/" },
   { category = "generic", url = "https://hackingblogs.com/feed/" },
