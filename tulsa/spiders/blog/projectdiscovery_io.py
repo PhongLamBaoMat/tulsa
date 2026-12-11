@@ -1,7 +1,7 @@
-import json
 from datetime import datetime
 from time import mktime
 from typing import override
+from urllib.parse import urljoin
 
 from crawlee import Request
 from crawlee.crawlers import ParselCrawlingContext
@@ -19,38 +19,48 @@ class ProjectdiscoveryIoSpider(Spider):
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]
         return await super().run(
-            [
-                Request.from_url(
-                    "https://projectdiscovery.io/blog/stories/1", headers={"Rsc": "1"}
-                )
-            ]
+            [Request.from_url("https://projectdiscovery.io/blog/stories/1")]
         )
 
     @staticmethod
     async def default_request_handler(context: ParselCrawlingContext):
-        res = (await context.http_response.read()).decode()
-        pos = res.find("f:[")
-        json_data = res[pos + 2 :]
-        items = json.loads(json_data)[3]["children"][1][3]["children"][0][3][
-            "children"
-        ][3]["stories"]
-
+        items = context.selector.xpath(
+            '//div[@class="grid grid-cols-1 gap-10 pb-10 md:grid-cols-2 lg:grid-cols-3"]/div'
+        )
         if len(items) == 0:
-            context.log.error(f"{context.request.url} | Cannot find stories")
+            context.log.error(f"{context.request.url} | Cannot find HTML element")
             return
 
         for entry in items:
-            title = entry["title"]
-            url = f"https://projectdiscovery.io/blog/{entry['slug']}"
-            published = parse_date(entry["published_at"])
-            thumbnail = entry["feature_image"]
-            # TODO: the description needs to be ...
-            description = entry["excerpt"]
+            title = entry.xpath(".//h3/text()").get()
+            if not title:
+                context.log.error(
+                    f"{context.request.url} | Cannot find title HTML element"
+                )
+                continue
+            url = entry.xpath(".//a/@href").get()
+            if not url:
+                context.log.error(
+                    f"{context.request.url} | Cannot find url HTML element"
+                )
+                continue
+            url = urljoin(context.request.loaded_url or context.request.url, url)
+            description = entry.xpath(
+                './/p[@class="l6-body line-clamp-3 text-[var(--l6-fg-2)]"]/text()'
+            ).get()
+            thumbnail = entry.xpath(".//img/@src").get()
+            published = entry.xpath(".//time/@dateTime").get()
 
             item = Blog(url=url, title=title)
-            item.description = description
-            item.thumbnail = thumbnail
+            if description:
+                item.description = description
+            if thumbnail:
+                item.thumbnail = urljoin(
+                    context.request.loaded_url or context.request.url, thumbnail
+                )
             if published:
-                item.published = datetime.fromtimestamp(mktime(published))
+                published = parse_date(published)
+                if published:
+                    item.published = datetime.fromtimestamp(mktime(published))
 
             yield item
