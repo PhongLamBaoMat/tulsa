@@ -84,6 +84,8 @@ rss = [
   { category = "blockchain", url = "https://usmannkhan.com/feed" },
   { category = "blockchain", url = "https://www.certik.com/blog/rss.xml" },
   { category = "blockchain", url = "https://www.gmhacker.com/rss/" },
+  { category = "blockchain", url = "https://www.halborn.com/audits/feed.xml" },
+  { category = "blockchain", url = "https://www.halborn.com/blog/feed.xml" },
   { category = "bug-bounty", url = "https://blog.intigriti.com/feed/" },
   { category = "bug-bounty", url = "https://hatsfinance.medium.com/feed" },
   { category = "bug-bounty", url = "https://ndevtk.github.io/writeups/feed.xml" },
