@@ -82,6 +82,7 @@ rss = [
   { category = "blockchain", url = "https://peckshield.medium.com/feed" },
   { category = "blockchain", url = "https://slowmist.medium.com/feed" },
   { category = "blockchain", url = "https://usmannkhan.com/feed" },
+  { category = "blockchain", url = "https://www.certik.com/blog/rss.xml" },
   { category = "blockchain", url = "https://www.gmhacker.com/rss/" },
   { category = "bug-bounty", url = "https://blog.intigriti.com/feed/" },
   { category = "bug-bounty", url = "https://hatsfinance.medium.com/feed" },
