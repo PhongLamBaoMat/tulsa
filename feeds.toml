@@ -110,7 +110,6 @@ rss = [
   { category = "generic", url = "https://0xsp.com/feed/" },
   { category = "generic", url = "https://0xstarlight.github.io/feed.xml" },
   { category = "generic", url = "https://0xsultan.github.io/feed.xml" },
-  { category = "generic", url = "https://0xtoxin.github.io/feed.xml" },
   { category = "generic", url = "https://0xv1n.github.io/index.xml", fix_link = [
     "http://localhost:1313",
     "https://0xv1n.github.io",
