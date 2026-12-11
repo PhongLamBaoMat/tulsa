@@ -531,7 +531,6 @@ rss = [
   { category = "generic", url = "https://falconforce.nl/category/blue-teaming/feed/" },
   { category = "generic", url = "https://falconforce.nl/category/purple-teaming/feed/" },
   { category = "generic", url = "https://falconforce.nl/category/red-teaming/feed/" },
-  { category = "generic", url = "https://fareedfauzi.github.io/feed.xml" },
   { category = "generic", url = "https://farena.in/feed.xml" },
   { category = "generic", url = "https://feed.cnblogs.com/blog/u/406975/rss/" },
   { category = "generic", url = "https://feeds.feedburner.com/GynvaelColdwindEN" },
