@@ -1041,6 +1041,7 @@ rss = [
   { category = "generic", url = "https://sick.codes/feed/" },
   { category = "generic", url = "https://sicks3c.github.io/index.xml" },
   { category = "generic", url = "https://signal.org/blog/rss.xml" },
+  { category = "generic", url = "https://signal11.io/rss.xml" },
   { category = "generic", url = "https://simondotsh.com/feed.xml" },
   { category = "generic", url = "https://simulatedattack.com/feed/" },
   { category = "generic", url = "https://sinn.io/rss.xml" },
