@@ -42,7 +42,6 @@ blogspot = [
   { category = "generic", url = "https://reusablesec.blogspot.com" },
   { category = "generic", url = "https://ricercasecurity.blogspot.com" },
   { category = "generic", url = "https://seanpesce.blogspot.com" },
-  { category = "generic", url = "https://secreltyhiddenwriteups.blogspot.com" },
   { category = "generic", url = "https://security.googleblog.com" },
   { category = "generic", url = "https://securitynik.blogspot.com" },
   { category = "generic", url = "https://standa-note.blogspot.com" },
