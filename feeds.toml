@@ -1041,8 +1041,6 @@ rss = [
   { category = "generic", url = "https://simondotsh.com/feed.xml" },
   { category = "generic", url = "https://simulatedattack.com/feed/" },
   { category = "generic", url = "https://sinn.io/rss.xml" },
-  { category = "generic", url = "https://skii.dev/rss/" },
-  { category = "generic", url = "https://skii.dev/rss/" },
   { category = "generic", url = "https://skr1x.github.io/feed.xml" },
   { category = "generic", url = "https://skyblue.team/index.xml" },
   { category = "generic", url = "https://slack.engineering/tags/security/feed/" },
