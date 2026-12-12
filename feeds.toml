@@ -1187,7 +1187,6 @@ rss = [
   { category = "generic", url = "https://wildptr.io/feed/" },
   { category = "generic", url = "https://windows-internals.com/feed/" },
   { category = "generic", url = "https://winternl.com/feed/" },
-  { category = "generic", url = "https://wjlshare.com/feed" },
   { category = "generic", url = "https://wojciechregula.blog/rss.xml" },
   { category = "generic", url = "https://wololo.net/category/security/feed/" },
   { category = "generic", url = "https://words.filippo.io/rss/" },
