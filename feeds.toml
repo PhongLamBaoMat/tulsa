@@ -852,7 +852,6 @@ rss = [
   { category = "generic", url = "https://one.0day.works/rss.xml" },
   { category = "generic", url = "https://onecloudemoji.github.io/feed.xml" },
   { category = "generic", url = "https://op-co.de/blog/index.rss" },
-  { category = "generic", url = "https://orca.security/resources/category/research/feed/" },
   { category = "generic", url = "https://osamaelnaggar.com/feed.xml" },
   { category = "generic", url = "https://ostro.ws/feed.xml" },
   { category = "generic", url = "https://osv.dev/blog/index.xml" },
