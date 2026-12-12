@@ -3,7 +3,7 @@ import os
 from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
-from typing import TypedDict, cast, final, override
+from typing import Any, TypedDict, cast, final, override
 
 from crawlee import Request
 from crawlee.crawlers import ParselCrawlingContext
@@ -43,8 +43,8 @@ async def default_handler(context: ParselCrawlingContext) -> AsyncIterator[Blog]
 
 @final
 class YoutubeSpider(Spider):
-    def __init__(self, channels: list[tuple[str, Category]]):
-        super().__init__(default_request_handler=default_handler)
+    def __init__(self, channels: list[tuple[str, Category]], **kwarg: Any):
+        super().__init__(default_request_handler=default_handler, **kwarg)
         token = os.getenv("YOUTUBE_API_TOKEN")
         if not token:
             raise ValueError("YOUTUBE_API_TOKEN environment variable is not set")

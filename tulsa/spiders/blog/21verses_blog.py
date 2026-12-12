@@ -1,7 +1,7 @@
 from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
-from typing import cast, override
+from typing import Any, cast, override
 from urllib.parse import urljoin
 
 from crawlee.crawlers import ParselCrawlingContext
@@ -39,8 +39,9 @@ async def default_request_handler(
 class Verses21Spider(Spider):
     def __init__(
         self,
+        **kwarg: Any
     ) -> None:
-        super().__init__(default_request_handler=default_request_handler)
+        super().__init__(default_request_handler=default_request_handler, **kwarg)
 
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]

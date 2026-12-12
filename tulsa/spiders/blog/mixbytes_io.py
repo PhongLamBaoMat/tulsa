@@ -1,6 +1,6 @@
 from datetime import datetime
 from time import mktime
-from typing import cast, override
+from typing import Any, cast, override
 from urllib.parse import urljoin
 
 from crawlee import Request
@@ -13,8 +13,8 @@ from tulsa.models import Blog, Category
 
 
 class MixbytesIoSpider(Spider):
-    def __init__(self) -> None:
-        super().__init__(default_request_handler=self.default_request_handler)
+    def __init__(self, **kwarg: Any) -> None:
+        super().__init__(default_request_handler=self.default_request_handler, **kwarg)
         self.router._handlers_by_label["fetch_articles"] = self.fetch_articles  # pyright: ignore [reportPrivateUsage]
 
     @override

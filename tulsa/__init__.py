@@ -28,10 +28,13 @@ TCrawlingContext = TypeVar("TCrawlingContext", HttpCrawlingContext, HtmlCrawling
 class SpiderRouter(Router[ParselCrawlingContext]):
     pipelines: list[Pipeline]
 
-    def __init__(self) -> None:
+    def __init__(self, pipelines: list[Pipeline] | None = None) -> None:
         super().__init__()
         self.pipelines = sorted(
-            filter(lambda p: p.enabled, load_all_pipelines()),
+            filter(
+                lambda p: p.enabled,
+                load_all_pipelines() if pipelines is None else pipelines,
+            ),
             key=lambda p: p.priority,
         )
 
@@ -69,6 +72,8 @@ class Spider(ParselCrawler):
         default_request_handler: Callable[
             [ParselCrawlingContext], AsyncIterator[BaseModel]
         ],
+        # Spider uses built-in pipelines if `pipelines = None`
+        pipelines: list[Pipeline] | None = None,
         allow_redirects: bool = True,
         **kwargs: Unpack[BasicCrawlerOptions[ParselCrawlingContext]],
     ) -> None:
@@ -81,7 +86,7 @@ class Spider(ParselCrawler):
         kwargs["storage_client"] = MemoryStorageClient()
         kwargs["http_client"] = http_client
         super().__init__(**kwargs)
-        self.router = SpiderRouter()  # pyright: ignore [reportUnannotatedClassAttribute]
+        self.router = SpiderRouter(pipelines=pipelines)  # pyright: ignore [reportUnannotatedClassAttribute]
         _ = self.router.default_handler(default_request_handler)
         self.log.info(
             f"Loaded pipelines: {list(map(lambda x: f'{x.__class__.__module__}.{x.__class__.__name__}', self.router.pipelines))}"

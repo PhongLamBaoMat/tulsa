@@ -2,7 +2,7 @@ import json
 from collections.abc import AsyncIterator
 from datetime import UTC, datetime
 from time import mktime
-from typing import final, override
+from typing import Any, final, override
 
 from crawlee import ConcurrencySettings
 from crawlee.crawlers import ParselCrawlingContext
@@ -65,7 +65,7 @@ async def default_handler(context: ParselCrawlingContext) -> AsyncIterator[Cve]:
 
 @final
 class NistCveSpider(Spider):
-    def __init__(self, from_published: datetime | None = None):
+    def __init__(self, from_published: datetime | None = None, **kwarg: Any):
         concurreny_settings = ConcurrencySettings(
             min_concurrency=1,
             max_concurrency=1,
@@ -75,6 +75,7 @@ class NistCveSpider(Spider):
         super().__init__(
             default_request_handler=default_handler,
             concurrency_settings=concurreny_settings,
+            **kwarg
         )
         if not from_published:
             from_published = datetime.fromtimestamp(

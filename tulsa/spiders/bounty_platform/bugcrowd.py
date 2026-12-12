@@ -2,7 +2,7 @@ import json
 from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
-from typing import TypedDict, final, override
+from typing import Any, TypedDict, final, override
 
 from crawlee.crawlers import ParselCrawlingContext
 from crawlee.statistics import FinalStatistics
@@ -61,9 +61,9 @@ async def default_request_handler(
 
 @final
 class BugcrowdHacktivitySpider(Spider):
-    def __init__(self):
+    def __init__(self, **kwarg: Any):
         super().__init__(
-            default_request_handler=default_request_handler,
+            default_request_handler=default_request_handler, **kwarg
         )
 
     @override

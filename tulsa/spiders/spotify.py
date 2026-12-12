@@ -3,7 +3,7 @@ import os
 from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
-from typing import TypedDict, cast, final, override
+from typing import Any, TypedDict, cast, final, override
 from urllib.parse import urlencode
 
 from crawlee import Request
@@ -55,8 +55,8 @@ async def fetch_access_token(context: ParselCrawlingContext):
 
 @final
 class SpotifySpider(Spider):
-    def __init__(self, shows: list[tuple[str, Category]]) -> None:
-        super().__init__(default_request_handler=default_handler)
+    def __init__(self, shows: list[tuple[str, Category]], **kwarg: Any) -> None:
+        super().__init__(default_request_handler=default_handler, **kwarg)
         self.router._handlers_by_label["fetch_access_token"] = fetch_access_token  # pyright: ignore [reportPrivateUsage]
         token = os.getenv("SPOTIFY_API_TOKEN")
         if not token:

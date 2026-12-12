@@ -1,6 +1,6 @@
 from datetime import datetime
 from time import mktime
-from typing import override
+from typing import Any, override
 
 import feedparser
 from bs4 import BeautifulSoup
@@ -33,9 +33,9 @@ async def default_request_handler(context: ParselCrawlingContext):
 
 
 class SsddisclosureComSpider(Spider):
-    def __init__(self):
+    def __init__(self, **kwarg: Any):
         super().__init__(
-            default_request_handler=default_request_handler, allow_redirects=False
+            default_request_handler=default_request_handler, allow_redirects=False, **kwarg
         )
 
     @override
