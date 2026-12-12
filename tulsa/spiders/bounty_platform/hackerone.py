@@ -2,7 +2,7 @@ import json
 from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
-from typing import override
+from typing import Any, override
 
 from crawlee import ConcurrencySettings, Request
 from crawlee.crawlers import ParselCrawlingContext
@@ -51,11 +51,12 @@ async def default_request_handler(
 
 
 class HackeroneHacktivitySpider(Spider):
-    def __init__(self):
+    def __init__(self, **kwarg: Any):
         concurrent_settings = ConcurrencySettings(max_tasks_per_minute=10)
         super().__init__(
             default_request_handler=default_request_handler,
             concurrency_settings=concurrent_settings,
+            **kwarg
         )
 
     @override

@@ -2,7 +2,7 @@ import json
 from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
-from typing import override
+from typing import Any, override
 from urllib.parse import urljoin
 
 from crawlee import Request
@@ -56,8 +56,8 @@ async def fetch_articles(context: ParselCrawlingContext):
 
 
 class DarktraceSpider(Spider):
-    def __init__(self):
-        super().__init__(default_request_handler=default_request_handler)
+    def __init__(self, **kwarg: Any):
+        super().__init__(default_request_handler=default_request_handler, **kwarg)
         self.router._handlers_by_label["fetch_articles"] = fetch_articles  # pyright: ignore [reportPrivateUsage]
 
     @override

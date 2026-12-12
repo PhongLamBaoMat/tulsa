@@ -1,5 +1,5 @@
 from html.parser import HTMLParser
-from typing import override
+from typing import Any, override
 
 import feedparser
 from crawlee import Request
@@ -29,8 +29,8 @@ class LinkFinder(HTMLParser):
 
 
 class RedditComSpider(Spider):
-    def __init__(self) -> None:
-        super().__init__(default_request_handler=self.default_request_handler)
+    def __init__(self, **kwarg: Any) -> None:
+        super().__init__(default_request_handler=self.default_request_handler, **kwarg)
         self.router._handlers_by_label["fetch_articles"] = self.fetch_articles  # pyright: ignore [reportPrivateUsage]
 
     @override

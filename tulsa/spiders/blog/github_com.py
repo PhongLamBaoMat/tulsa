@@ -2,7 +2,7 @@ import json
 import os
 from datetime import datetime
 from time import mktime
-from typing import final, override
+from typing import Any, final, override
 
 from crawlee import Request
 from crawlee.crawlers import ParselCrawlingContext
@@ -15,8 +15,8 @@ from tulsa.models import Blog
 
 @final
 class GoogleSecurityResearchSpider(Spider):
-    def __init__(self) -> None:
-        super().__init__(default_request_handler=self.default_request_handler)
+    def __init__(self, **kwarg: Any) -> None:
+        super().__init__(default_request_handler=self.default_request_handler, **kwarg)
         token = os.getenv("GITHUB_ADVISORY_API_TOKEN")
         if not token or len(token) == 0:
             raise ValueError(

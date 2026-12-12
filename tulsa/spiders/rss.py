@@ -228,8 +228,8 @@ async def default_handler(context: ParselCrawlingContext) -> AsyncIterator[Blog]
 
 @final
 class RssSpider(Spider):
-    def __init__(self, requests: list[Request]):
-        super().__init__(default_request_handler=default_handler)
+    def __init__(self, requests: list[Request], **kwarg: Any):
+        super().__init__(default_request_handler=default_handler, **kwarg)
         self.requests = requests
 
     @override

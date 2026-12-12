@@ -3,7 +3,7 @@ import os
 from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
-from typing import TypedDict, cast, final, override
+from typing import Any, TypedDict, cast, final, override
 
 from bs4 import BeautifulSoup
 from crawlee import ConcurrencySettings, Request
@@ -60,11 +60,12 @@ async def prefetch_url(context: ParselCrawlingContext):
 
 @final
 class BlogspotSpider(Spider):
-    def __init__(self, requests: list[Request]):
+    def __init__(self, requests: list[Request], **kwarg: Any):
         concurrency_settings = ConcurrencySettings(max_tasks_per_minute=30)
         super().__init__(
             default_request_handler=default_handler,
             concurrency_settings=concurrency_settings,
+            **kwarg
         )
         self.router._handlers_by_label["prefetch"] = prefetch_url  # pyright: ignore [reportPrivateUsage]
         token = os.getenv("BLOGSPOT_API_TOKEN")

@@ -1,6 +1,6 @@
 from datetime import datetime
 from time import mktime
-from typing import override
+from typing import Any, override
 from urllib.parse import urljoin
 
 from crawlee.crawlers import ParselCrawlingContext
@@ -12,8 +12,8 @@ from tulsa.models import Blog
 
 
 class ShalzuthComSpider(Spider):
-    def __init__(self) -> None:
-        super().__init__(default_request_handler=self.default_request_handler)
+    def __init__(self, **kwarg: Any) -> None:
+        super().__init__(default_request_handler=self.default_request_handler, **kwarg)
 
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]

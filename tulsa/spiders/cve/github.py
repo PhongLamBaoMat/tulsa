@@ -4,7 +4,7 @@ import re
 from collections.abc import AsyncIterator
 from datetime import UTC, datetime
 from time import mktime
-from typing import final, override
+from typing import Any, final, override
 
 from crawlee import Request
 from crawlee.crawlers import ParselCrawlingContext
@@ -55,8 +55,8 @@ class GithubCveSpider(Spider):
     from_published: str
     token: str
 
-    def __init__(self, from_published: datetime | None = None):
-        super().__init__(default_request_handler=default_handler)
+    def __init__(self, from_published: datetime | None = None, **kwarg: Any):
+        super().__init__(default_request_handler=default_handler, **kwarg)
         if not from_published:
             from_published = datetime.fromtimestamp(
                 datetime.now(UTC).timestamp() - 60 * 60 * 24 * 7

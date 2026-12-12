@@ -1,5 +1,5 @@
 import json
-from typing import override
+from typing import Any, override
 
 from crawlee import Request
 from crawlee.crawlers import (
@@ -39,8 +39,8 @@ async def fetch_articles(context: ParselCrawlingContext):
 
 
 class BinarydefenseComSpider(Spider):
-    def __init__(self) -> None:
-        super().__init__(default_request_handler=default_request_handler)
+    def __init__(self, **kwarg: Any) -> None:
+        super().__init__(default_request_handler=default_request_handler, **kwarg)
         self.router._handlers_by_label["fetch_articles"] = fetch_articles  # pyright: ignore [reportPrivateUsage]
 
     @override
