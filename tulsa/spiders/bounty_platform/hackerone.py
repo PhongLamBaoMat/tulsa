@@ -1,6 +1,4 @@
-import base64
 import json
-import os
 from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
@@ -53,18 +51,12 @@ async def default_request_handler(
 
 
 class HackeroneHacktivitySpider(Spider):
-    token: str
-
     def __init__(self):
         concurrent_settings = ConcurrencySettings(max_tasks_per_minute=10)
         super().__init__(
             default_request_handler=default_request_handler,
             concurrency_settings=concurrent_settings,
         )
-        token = os.getenv("HACKERONE_API_TOKEN")
-        if not token:
-            raise ValueError("HACKERONE_API_TOKEN environment variable is not set")
-        self.token = token
 
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]
@@ -73,7 +65,6 @@ class HackeroneHacktivitySpider(Spider):
                 Request.from_url(
                     "https://api.hackerone.com/v1/hackers/hacktivity?queryString=disclosed:true&page[size]=25",
                     headers={
-                        "Authorization": f"Basic {base64.b64encode(f'{self.token}'.encode()).decode()}",
                         "Accept": "application/json",
                     },
                 )
