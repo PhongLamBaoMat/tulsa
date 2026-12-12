@@ -1,15 +1,11 @@
 import json
-import os
 from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
-from typing import TypedDict, cast, final, override
-from urllib.parse import urlencode
+from typing import TypedDict, final, override
 
-from crawlee import Request
 from crawlee.crawlers import ParselCrawlingContext
 from crawlee.statistics import FinalStatistics
-from pyotp import TOTP
 
 from tulsa import Spider
 from tulsa.helpers import parse_date
@@ -59,92 +55,8 @@ async def default_request_handler(
         item.program = program
         item.awarded = awarded
         item.severity = severity
+
         yield item
-
-
-async def login(context: ParselCrawlingContext):
-    if context.session is None:
-        context.log.error("The request session is None")
-        return
-
-    user_data = cast(BugcrowdAuth, context.request.user_data)  # pyright: ignore [reportInvalidCast]
-
-    await context.add_requests(
-        [
-            Request.from_url(
-                "https://identity.bugcrowd.com/login",
-                method="POST",
-                headers={
-                    "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-                    "X-Csrf-Token": context.session.cookies["csrf-token"],  # pyright: ignore [reportArgumentType]
-                    "Origin": "https://identity.bugcrowd.com",
-                },
-                payload=urlencode(
-                    {
-                        "username": user_data["username"],
-                        "password": user_data["password"],
-                        "otp_code": "",
-                        "backup_otp_code": "",
-                        "user_type": "RESEARCHER",
-                        "remember_me": "false",
-                    }
-                ),
-                label="otp_challenge",
-                user_data=user_data,
-                session_id=context.session.id,
-            )
-        ]
-    )
-
-
-async def otp_challenge(context: ParselCrawlingContext):
-    if context.session is None:
-        context.log.error("The request session is None")
-        return
-
-    user_data = cast(BugcrowdAuth, context.request.user_data)  # pyright: ignore [reportInvalidCast]
-
-    await context.add_requests(
-        [
-            Request.from_url(
-                "https://identity.bugcrowd.com/auth/otp-challenge",
-                method="POST",
-                headers={
-                    "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-                    "X-Csrf-Token": context.session.cookies["csrf-token"],  # pyright: ignore [reportArgumentType]
-                    "Origin": "https://identity.bugcrowd.com",
-                },
-                payload=urlencode(
-                    {
-                        "username": user_data["username"],
-                        "password": user_data["password"],
-                        "otp_code": TOTP(user_data["totp_token"]).now(),
-                        "backup_otp_code": "",
-                        "user_type": "RESEARCHER",
-                        "remember_me": "false",
-                    }
-                ),
-                label="set_session",
-                session_id=context.session.id,
-            )
-        ]
-    )
-
-
-async def set_session(context: ParselCrawlingContext):
-    if context.session is None:
-        context.log.error("The request session is None")
-        return
-
-    await context.add_requests(
-        [
-            Request.from_url(
-                f"https://bugcrowd.com/crowdstream.json?page={i}&filter_by=disclosures",
-                session_id=context.session.id,
-            )
-            for i in range(1, 4)
-        ]
-    )
 
 
 @final
@@ -152,29 +64,10 @@ class BugcrowdHacktivitySpider(Spider):
     def __init__(self):
         super().__init__(
             default_request_handler=default_request_handler,
-            ignore_http_error_status_codes=[422],
         )
-        self.router._handlers_by_label["login"] = login  # pyright: ignore [reportPrivateUsage]
-        self.router._handlers_by_label["otp_challenge"] = otp_challenge  # pyright: ignore [reportPrivateUsage]
-        self.router._handlers_by_label["set_session"] = set_session  # pyright: ignore [reportPrivateUsage]
-
-        auth = os.getenv("BUGCROWD_AUTH")
-        if not auth:
-            raise ValueError("BUGCROWD_AUTH environment variable is not set")
-        self.username, self.password, self.topt_token = auth.split("|")
 
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]
         return await super().run(
-            [
-                Request.from_url(
-                    "https://identity.bugcrowd.com/login?user_hint=researcher",
-                    label="login",
-                    user_data={
-                        "username": self.username,
-                        "password": self.password,
-                        "totp_token": self.topt_token,
-                    },
-                )
-            ]
+            ["https://bugcrowd.com/crowdstream.json?filter_by=disclosures"]
         )
