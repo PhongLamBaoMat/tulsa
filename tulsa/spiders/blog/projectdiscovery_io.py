@@ -49,7 +49,7 @@ class ProjectdiscoveryIoSpider(Spider):
                 './/p[@class="l6-body line-clamp-3 text-[var(--l6-fg-2)]"]/text()'
             ).get()
             thumbnail = entry.xpath(".//img/@src").get()
-            published = entry.xpath(".//time/@dateTime").get()
+            published = entry.xpath(".//time/@datetime").get()
 
             item = Blog(url=url, title=title)
             if description:
