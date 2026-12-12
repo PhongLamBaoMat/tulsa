@@ -1,10 +1,10 @@
 [build-system]
-requires = ["uv_build>=0.9.7,<0.10.0"]
+requires = ["uv_build>=0.9.7"]
 build-backend = "uv_build"
 
 [project]
 name = "tulsa"
-version = "0.0.1"
+version = "0.2"
 description = "Bot thu nhặt tin tức về lĩnh vực an toàn thông tin (cyber security)."
 readme = "README.md"
 requires-python = ">=3.13,<4.0"
