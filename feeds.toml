@@ -97,6 +97,7 @@ rss = [
   { category = "generic", url = "http://www.kamilonurozkaleli.com/index.xml" },
   { category = "generic", url = "http://zitstif.no-ip.org/?feed=rss2" },
   { category = "generic", url = "https://0dave.ch/posts/index.xml" },
+  { category = "generic", url = "https://0day-rubbish.com/rss.xml" },
   { category = "generic", url = "https://0day.click/index.xml" },
   { category = "generic", url = "https://0day.work/index.xml" },
   { category = "generic", url = "https://0dr3f.github.io/feed.xml" },
