@@ -12,7 +12,6 @@ from tulsa.helpers import parse_date
 from tulsa.models import Blog, Category
 
 
-
 class ZerosploitCoSpider(Spider):
     def __init__(self, **kwarg: Any):
         super().__init__(default_request_handler=self.default_request_handler, **kwarg)
