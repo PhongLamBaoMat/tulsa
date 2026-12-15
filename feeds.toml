@@ -975,6 +975,7 @@ rss = [
   { category = "generic", url = "https://rls1004.github.io/feed.xml" },
   { category = "generic", url = "https://robocoffee.de/?feed=rss2&cat=50" },
   { category = "generic", url = "https://rogierdijkman.medium.com/feed" },
+  { category = "generic", url = "https://rogueauthority.org/feed" },
   { category = "generic", url = "https://rootsecdev.medium.com/feed" },
   { category = "generic", url = "https://rot256.dev/post/index.xml" },
   { category = "generic", url = "https://rotarydrone.medium.com/feed" },
