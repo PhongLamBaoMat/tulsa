@@ -751,6 +751,7 @@ rss = [
   { category = "generic", url = "https://maskray.me/blog/atom.xml" },
   { category = "generic", url = "https://massgrave.dev/blog/rss.xml" },
   { category = "generic", url = "https://matheuzsecurity.github.io/index.xml" },
+  { category = "generic", url = "https://mathewsolnik.com/writeups/feed.xml" },
   { category = "generic", url = "https://maxkersten.nl/blog/feed/" },
   { category = "generic", url = "https://mayfly277.github.io/feed.xml" },
   { category = "generic", url = "https://mazinahmed.net/index.xml" },
