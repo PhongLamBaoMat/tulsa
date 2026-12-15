@@ -9,7 +9,7 @@ from crawlee.statistics import FinalStatistics
 
 from tulsa import Spider
 from tulsa.helpers import parse_date
-from tulsa.models import Blog, Category
+from tulsa.models import Blog
 
 
 class FogsecurityIoSpider(Spider):
