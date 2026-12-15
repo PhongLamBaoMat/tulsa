@@ -1,6 +1,6 @@
+import json
 from collections.abc import AsyncIterator
 from datetime import datetime
-import json
 from time import mktime
 from typing import Any, override
 
