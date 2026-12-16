@@ -1151,6 +1151,7 @@ rss = [
   { category = "generic", url = "https://tulach.cc/feed.xml" },
   { category = "generic", url = "https://turb0yoda.com/feed.xml" },
   { category = "generic", url = "https://tvcutsem.github.io/feed.xml" },
+  { category = "generic", url = "https://typhooncon.com/feed/" },
   { category = "generic", url = "https://u0041.co/index.xml" },
   { category = "generic", url = "https://u1f383.github.io/feed.xml" },
   { category = "generic", url = "https://unit42.paloaltonetworks.com/feed/" },
