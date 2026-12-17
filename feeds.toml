@@ -895,6 +895,7 @@ rss = [
   { category = "generic", url = "https://pilfer.github.io/index.xml" },
   { category = "generic", url = "https://plowsec.github.io/atom.xml" },
   { category = "generic", url = "https://podalirius.net/en/articles/index.xml" },
+  { category = "generic", url = "https://poljak-engineering.com/posts/index.xml" },
   { category = "generic", url = "https://poppopret.org/feed/" },
   { category = "generic", url = "https://portswigger.net/blog/rss" },
   { category = "generic", url = "https://portswigger.net/research/rss" },
