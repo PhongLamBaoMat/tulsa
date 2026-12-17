@@ -468,6 +468,7 @@ rss = [
   { category = "generic", url = "https://dawnslab.jd.com/atom.xml" },
   { category = "generic", url = "https://dayzerosec.com/feed.xml" },
   { category = "generic", url = "https://dazzyddos.github.io/feed.xml" },
+  { category = "generic", url = "https://dbg.re/index.xml" },
   { category = "generic", url = "https://decoder.cloud/feed/" },
   { category = "generic", url = "https://defcon.org/defconrss.xml" },
   { category = "generic", url = "https://delroth.net/posts/index.xml" },
