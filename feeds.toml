@@ -569,6 +569,7 @@ rss = [
   { category = "generic", url = "https://fy.blackhats.net.au/rss.xml" },
   { category = "generic", url = "https://fysac.github.io/index.xml" },
   { category = "generic", url = "https://g3tsyst3m.github.io/feed.xml" },
+  { category = "generic", url = "https://gabdevele.dev/rss.xml" },
   { category = "generic", url = "https://gabrieldurdiak.github.io/feed" },
   { category = "generic", url = "https://gatari.dev/index.xml" },
   { category = "generic", url = "https://gerbsec.com/feed.xml" },
