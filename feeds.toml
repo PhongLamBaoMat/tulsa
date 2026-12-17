@@ -1,6 +1,7 @@
 blogspot = [
   { categirt = "generic", url = "https://justhaifei1.blogspot.com" },
   { category = "generic", url = "https://3xpl01tc0d3r.blogspot.com" },
+  { category = "generic", url = "https://agus.red/atom.xml" },
   { category = "generic", url = "https://antonioparata.blogspot.com" },
   { category = "generic", url = "https://artemonsecurity.blogspot.com" },
   { category = "generic", url = "https://artsploit.blogspot.com" },
