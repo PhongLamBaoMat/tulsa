@@ -1148,6 +1148,7 @@ rss = [
   { category = "generic", url = "https://threatmon.io/category/blog/cyber-threat-landscape/feed/" },
   { category = "generic", url = "https://threatmon.io/category/blog/stealer-malware/feed/" },
   { category = "generic", url = "https://tierzerosecurity.co.nz/feed.xml" },
+  { category = "generic", url = "https://tij.me/feeds/atom.xml" },
   { category = "generic", url = "https://tin-z.github.io/feed.xml" },
   { category = "generic", url = "https://tinyhack.com/feed/" },
   { category = "generic", url = "https://tomforb.es/feed.xml" },
