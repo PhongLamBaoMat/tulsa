@@ -536,6 +536,7 @@ rss = [
   { category = "generic", url = "https://eta.st/feed.xml" },
   { category = "generic", url = "https://etenal.me/feed/atom" },
   { category = "generic", url = "https://evanconnelly.github.io/index.xml" },
+  { category = "generic", url = "https://events.ccc.de/en/feed" },
   { category = "generic", url = "https://evotec.xyz/feed/" },
   { category = "generic", url = "https://exatrack.com/rss.xml" },
   { category = "generic", url = "https://execc0de.github.io/index.xml" },
