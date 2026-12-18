@@ -1057,6 +1057,7 @@ rss = [
   { category = "generic", url = "https://sh3llsp4wn.github.io/feed" },
   { category = "generic", url = "https://shellcromancer.io/posts/index.xml" },
   { category = "generic", url = "https://shenaniganslabs.io/feed" },
+  { category = "generic", url = "https://shinigami.so/feed.xml" },
   { category = "generic", url = "https://shishirsubedi.com.np/feed.xml" },
   { category = "generic", url = "https://shorsec.io/feed/" },
   { category = "generic", url = "https://sick.codes/feed/" },
