@@ -87,6 +87,7 @@ rss = [
   { category = "blockchain", url = "https://medium.com/feed/numen-cyber-labs/tagged/web3" },
   { category = "blockchain", url = "https://osec.io/rss.xml" },
   { category = "blockchain", url = "https://peckshield.medium.com/feed" },
+  { category = "blockchain", url = "https://s3v3ru5.github.io/posts/index.xml" },
   { category = "blockchain", url = "https://slowmist.medium.com/feed" },
   { category = "blockchain", url = "https://usmannkhan.com/feed" },
   { category = "blockchain", url = "https://www.certik.com/blog/rss.xml" },
