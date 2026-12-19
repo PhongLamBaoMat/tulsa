@@ -1294,6 +1294,7 @@ rss = [
   { category = "generic", url = "https://www.darkrelay.com/blog-feed.xml" },
   { category = "generic", url = "https://www.deep-kondah.com/rss/" },
   { category = "generic", url = "https://www.deepinstinct.com/blog/feed.xml" },
+  { category = "generic", url = "https://www.derp.ca/feed.xml" },
   { category = "generic", url = "https://www.dexpose.io/category/infostealers/feed/" },
   { category = "generic", url = "https://www.dexpose.io/category/researches/feed/" },
   { category = "generic", url = "https://www.dexpose.io/category/threat-actors/feed/" },
