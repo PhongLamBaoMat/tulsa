@@ -310,6 +310,7 @@ rss = [
   { category = "generic", url = "https://blog.openthreatresearch.com/rss/" },
   { category = "generic", url = "https://blog.orange.tw/atom.xml" },
   { category = "generic", url = "https://blog.oss-fuzz.com/posts/index.xml" },
+  { category = "generic", url = "https://blog.otterpwn.com/index.xml" },
   { category = "generic", url = "https://blog.paavo.me/atom.xml" },
   { category = "generic", url = "https://blog.paradoxis.nl/feed" },
   { category = "generic", url = "https://blog.pentesterlab.com/feed" },
