@@ -196,6 +196,7 @@ rss = [
   { category = "generic", url = "https://azr43lkn1ght.github.io/posts/index.xml" },
   { category = "generic", url = "https://b.27p.de/index.xml" },
   { category = "generic", url = "https://b17fr13nds.github.io/index.xml" },
+  { category = "generic", url = "https://badbyte.io/rss/" },
   { category = "generic", url = "https://badoption.eu/feed.xml" },
   { category = "generic", url = "https://bakerstreetforensics.com/feed/" },
   { category = "generic", url = "https://balintmagyar.com/articles.xml" },
