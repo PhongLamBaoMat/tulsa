@@ -1467,6 +1467,7 @@ rss = [
   { category = "generic", url = "https://www.wiz.io/feed/tag/security/rss.xml" },
   { category = "generic", url = "https://www.zaproxy.org/blog/index.xml" },
   { category = "generic", url = "https://www.zerodayinitiative.com/blog/?format=rss" },
+  { category = "generic", url = "https://www.zeroscience.mk/zslrss.xml" },
   { category = "generic", url = "https://www.zscaler.com/blogs/feeds/security-research" },
   { category = "generic", url = "https://x41-dsec.de/feed.xml" },
   { category = "generic", url = "https://x64.sh/rss.xml" },
