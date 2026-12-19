@@ -30,6 +30,7 @@ blogspot = [
   { category = "generic", url = "https://hvinternals.blogspot.com" },
   { category = "generic", url = "https://hybrid-analysis.blogspot.com" },
   { category = "generic", url = "https://justhaifei1.blogspot.com" },
+  { category = "generic", url = "https://labs.beazley.security/articles/atom.xml" },
   { category = "generic", url = "https://mahmoudsec.blogspot.com" },
   { category = "generic", url = "https://malwaremaloney.blogspot.com" },
   { category = "generic", url = "https://martypc.blogspot.com" },
