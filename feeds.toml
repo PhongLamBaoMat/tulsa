@@ -755,6 +755,7 @@ rss = [
   { category = "generic", url = "https://makemalware.com/index.xml" },
   { category = "generic", url = "https://maknee.github.io/feed" },
   { category = "generic", url = "https://malacupa.com/feed.xml" },
+  { category = "generic", url = "https://malbearlabs.com/feed.xml" },
   { category = "generic", url = "https://malcrove.com/feed/" },
   { category = "generic", url = "https://malwareandstuff.com/feed/" },
   { category = "generic", url = "https://malwaretech.com/feed.xml" },
