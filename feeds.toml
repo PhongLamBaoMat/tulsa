@@ -41,6 +41,7 @@ blogspot = [
   { category = "generic", url = "https://neonprimetime.blogspot.com" },
   { category = "generic", url = "https://notes.netbytesec.com" },
   { category = "generic", url = "https://osdfir.blogspot.com" },
+  { category = "generic", url = "https://piyolog.hatenadiary.jp/feed" },
   { category = "generic", url = "https://redplait.blogspot.com" },
   { category = "generic", url = "https://releases.portswigger.net" },
   { category = "generic", url = "https://repzret.blogspot.com" },
