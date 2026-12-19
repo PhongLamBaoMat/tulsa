@@ -65,6 +65,7 @@ blogspot = [
   { category = "generic", url = "https://www.ringzerolabs.com" },
   { category = "generic", url = "https://www.tiraniddo.dev" },
   { category = "generic", url = "https://www.willsroot.io" },
+  { category = "generic", url = "https://zeltser.com/rss.xml" },
   { category = "generic", url = "https://zerosum0x0.blogspot.com" },
 ]
 rss = [
