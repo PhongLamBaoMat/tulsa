@@ -19,6 +19,7 @@ blogspot = [
   { category = "generic", url = "https://blog.yappare.com" },
   { category = "generic", url = "https://bushidotoken.blogspot.com" },
   { category = "generic", url = "https://chesterlebron.blogspot.com" },
+  { category = "generic", url = "https://code610.blogspot.com" },
   { category = "generic", url = "https://delphoslabs.com/blog/feed.xml" },
   { category = "generic", url = "https://devsh0.github.io/feed.xml" },
   { category = "generic", url = "https://fernale.blogspot.com" },
