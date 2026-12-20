@@ -90,6 +90,7 @@ rss = [
   { category = "blockchain", url = "https://s3v3ru5.github.io/posts/index.xml" },
   { category = "blockchain", url = "https://slowmist.medium.com/feed" },
   { category = "blockchain", url = "https://usmannkhan.com/feed" },
+  { category = "blockchain", url = "https://vielite.github.io/rss.xml" },
   { category = "blockchain", url = "https://www.certik.com/blog/rss.xml" },
   { category = "blockchain", url = "https://www.gmhacker.com/rss/" },
   { category = "blockchain", url = "https://www.halborn.com/audits/feed.xml" },
