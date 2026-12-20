@@ -898,6 +898,7 @@ rss = [
   { category = "generic", url = "https://papermtn.co.uk/feed/" },
   { category = "generic", url = "https://parsiya.net/index.xml" },
   { category = "generic", url = "https://pascscha.ch/weblog/rss/" },
+  { category = "generic", url = "https://paul.koeck.dev/rss.xml" },
   { category = "generic", url = "https://paulsanders.co.uk/rss/" },
   { category = "generic", url = "https://paulsec.github.io/index.xml" },
   { category = "generic", url = "https://pberba.github.io/feed.xml" },
