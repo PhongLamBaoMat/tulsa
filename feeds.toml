@@ -619,6 +619,7 @@ rss = [
   { category = "generic", url = "https://hardcidr.com/posts/index.xml" },
   { category = "generic", url = "https://hardenedlinux.org/index.xml" },
   { category = "generic", url = "https://hardenedvault.net/blog/index.xml" },
+  { category = "generic", url = "https://hardwarehax.com/index.xml" },
   { category = "generic", url = "https://harfanglab.io/insidethelab/feed/" },
   { category = "generic", url = "https://hatless1der.com/feed/" },
   { category = "generic", url = "https://haxrob.net/rss.xml" },
