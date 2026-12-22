@@ -445,7 +445,6 @@ rss = [
   { category = "generic", url = "https://cravaterouge.com/articles/index.xml" },
   { category = "generic", url = "https://crnkovic.dev/rss/" },
   { category = "generic", url = "https://crypt0ace.github.io/feed.xml" },
-  { category = "generic", url = "https://cryptographycaffe.sandboxaq.com/index.xml" },
   { category = "generic", url = "https://crzphil.github.io/index.xml" },
   { category = "generic", url = "https://csandker.io/feed.xml" },
   { category = "generic", url = "https://ctf.re/feed.xml" },
