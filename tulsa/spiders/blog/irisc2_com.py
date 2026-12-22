@@ -21,7 +21,7 @@ class Irisc2ComSpider(Spider):
 
     @staticmethod
     async def default_request_handler(context: ParselCrawlingContext):
-        items = context.selector.xpath("//article")
+        items = context.selector.xpath('//div[@class="grid md:grid-cols-2 gap-8"]/a')
         if len(items) == 0:
             context.log.error(f"{context.request.url} | Cannot find HTML element")
             return
@@ -33,7 +33,7 @@ class Irisc2ComSpider(Spider):
                     f"{context.request.url} | Cannot find title HTML element"
                 )
                 continue
-            url = entry.xpath("./a/@href").get()
+            url = entry.xpath("./@href").get()
             if not url:
                 context.log.error(
                     f"{context.request.url} | Cannot find url HTML element"
@@ -41,11 +41,11 @@ class Irisc2ComSpider(Spider):
                 continue
             url = urljoin(context.request.loaded_url or context.request.url, url)
             description = entry.xpath(
-                './/p[@class="text-slate-300 leading-relaxed"]/text()'
+                './/p[@class="text-[#0D0F12]/65 text-[15px] leading-[1.75] mb-8 flex-grow"]/text()'
             ).get()
             thumbnail = entry.xpath(".//img/@src").get()
             published = entry.xpath(
-                './/span[@class="text-slate-400 ml-4 text-sm"]/text()'
+                './/span[@class="text-black/45"]/text()'
             ).get()
 
             item = Blog(url=url, title=title)
