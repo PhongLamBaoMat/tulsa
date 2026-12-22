@@ -1468,7 +1468,7 @@ rss = [
   { category = "generic", url = "https://www.timdbg.com/index.xml" },
   { category = "generic", url = "https://www.truesec.com/hub/blog/feed" },
   { category = "generic", url = "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/rss.xml" },
-  { category = "generic", url = "https://www.vaadata.com/blog/feed/" },
+  { category = "generic", url = "https://www.vaadata.com/en/feed/" },
   { category = "generic", url = "https://www.validin.com/index.xml" },
   { category = "generic", url = "https://www.varonis.com/feeds/rss.xml", only_tags = [
     "Threat Research",
