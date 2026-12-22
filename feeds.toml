@@ -536,7 +536,7 @@ rss = [
   { category = "generic", url = "https://engineering.grab.com/feed.xml", only_tags = [
     "security",
   ] },
-  { category = "generic", url = "https://engineers.ntt.com/archive/category/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC", only_tags = [
+  { category = "generic", url = "https://engineers.ntt.com/feed", only_tags = [
     "セキュリティ",
   ] },
   { category = "generic", url = "https://enigma0x3.net/feed/" },
