@@ -253,7 +253,6 @@ rss = [
   { category = "generic", url = "https://blog.coffinsec.com/feed.xml" },
   { category = "generic", url = "https://blog.colindou.ch/index.xml" },
   { category = "generic", url = "https://blog.compass-security.com/feed/" },
-  { category = "generic", url = "https://blog.convisoappsec.com/en/category/code-fighters-en-us/feed/" },
   { category = "generic", url = "https://blog.cr.yp.to/feed.application=xml" },
   { category = "generic", url = "https://blog.cryptographyengineering.com/feed/" },
   { category = "generic", url = "https://blog.cryptohack.org/feed.xml" },
