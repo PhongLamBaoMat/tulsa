@@ -24,7 +24,7 @@ class LorenzomeacciComSpider(Spider):
     @staticmethod
     async def default_request_handler(context: ParselCrawlingContext):
         data = context.selector.xpath(
-            '//astro-island[@prefix="v1" and @component-export="default"]/@props'
+            '//astro-island[@prefix="s1" and @component-export="default"]/@props'
         ).get()
 
         if not data:
