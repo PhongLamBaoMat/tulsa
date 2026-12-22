@@ -21,7 +21,6 @@ class MalantaAiSpider(Spider):
 
     @staticmethod
     async def default_request_handler(context: ParselCrawlingContext):
-        # context.log.info(f"{await context.http_response.read()}")
         items = context.selector.xpath(
             '//div[@role="listitem" and @class="resources_grid-item w-dyn-item"]'
         )
