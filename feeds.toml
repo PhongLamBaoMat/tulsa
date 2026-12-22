@@ -597,6 +597,7 @@ rss = [
   { category = "generic", url = "https://hack.lu/feed.xml" },
   { category = "generic", url = "https://hackcommander.github.io/feed.xml" },
   { category = "generic", url = "https://hackcompute.com/rss/" },
+  { category = "generic", url = "https://hackerforce.io/rss.xml" },
   { category = "generic", url = "https://hackingblogs.com/feed/" },
   { category = "generic", url = "https://hackingthe.cloud/feed_rss_created.xml" },
   { category = "generic", url = "https://hackliza.gal/en/index.xml" },
