@@ -471,7 +471,6 @@ rss = [
   { category = "generic", url = "https://daeken.svbtle.com/feed" },
   { category = "generic", url = "https://dalpix.com/rss.xml" },
   { category = "generic", url = "https://danaepp.com/feed" },
-  { category = "generic", url = "https://danielchronlund.com/feed/" },
   { category = "generic", url = "https://danielmangum.com/index.xml" },
   { category = "generic", url = "https://danielplohmann.github.io/feed.xml" },
   { category = "generic", url = "https://danrevah.github.io/feed.xml" },
