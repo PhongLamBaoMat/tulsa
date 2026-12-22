@@ -461,7 +461,6 @@ rss = [
   { category = "generic", url = "https://cybersins.com/categories/security/index.xml" },
   { category = "generic", url = "https://cyberthint.io/category/cyber-threats/feed/" },
   { category = "generic", url = "https://cyberthint.io/category/threat-intelligence-reports/feed/" },
-  { category = "generic", url = "https://cyberwarfare.live/blog/feed/" },
   { category = "generic", url = "https://cyble.com/blog/feed/" },
   { category = "generic", url = "https://cycode.com/blog/tag/research/feed/" },
   { category = "generic", url = "https://cyllective.com/blog/feed.xml" },
