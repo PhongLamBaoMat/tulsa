@@ -151,6 +151,7 @@ rss = [
   { category = "generic", url = "https://adrian-herrera.com/feed.xml" },
   { category = "generic", url = "https://adsecurity.org/?feed=rss2" },
   { category = "generic", url = "https://aff-wg.org/feed/" },
+  { category = "generic", url = "https://aftermathlabs.net/blog/index.xml" },
   { category = "generic", url = "https://aibaranov.github.io/feed.xml" },
   { category = "generic", url = "https://albocoder.github.io/feed.xml" },
   { category = "generic", url = "https://alden.io/index.xml" },
