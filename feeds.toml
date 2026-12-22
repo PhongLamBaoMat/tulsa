@@ -1240,7 +1240,7 @@ rss = [
   { category = "generic", url = "https://www.0x01team.com/feed/" },
   { category = "generic", url = "https://www.0x1c.zip/rss/" },
   { category = "generic", url = "https://www.0xc2.io/index.xml" },
-  { category = "generic", url = "https://www.acceis.fr/categorie/articles-techniques/feed/" },
+  { category = "generic", url = "https://www.acceis.fr/blog/index.xml" },
   { category = "generic", url = "https://www.accidentalrebel.com/feeds/all.atom.xml" },
   { category = "generic", url = "https://www.aeth.cc/rss.xml" },
   { category = "generic", url = "https://www.agwa.name/blog/feed" },
