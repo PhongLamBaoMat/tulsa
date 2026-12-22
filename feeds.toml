@@ -382,7 +382,6 @@ rss = [
   { category = "generic", url = "https://blog.zapb.de/rss.xml" },
   { category = "generic", url = "https://blog.zsec.uk/rss/" },
   { category = "generic", url = "https://blogs.jpcert.or.jp/en/atom.xml" },
-  { category = "generic", url = "https://blogs.juniper.net/threat-research/feed" },
   { category = "generic", url = "https://blogs.oracle.com/linux/rss" },
   { category = "generic", url = "https://blogs.vmware.com/security/threat-analysis-unit/feed" },
   { category = "generic", url = "https://bohops.com/feed/" },
