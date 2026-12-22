@@ -1081,7 +1081,6 @@ rss = [
   { category = "generic", url = "https://shenaniganslabs.io/feed" },
   { category = "generic", url = "https://shinigami.so/feed.xml" },
   { category = "generic", url = "https://shishirsubedi.com.np/feed.xml" },
-  { category = "generic", url = "https://shorsec.io/feed/" },
   { category = "generic", url = "https://sick.codes/feed/" },
   { category = "generic", url = "https://sicks3c.github.io/index.xml" },
   { category = "generic", url = "https://signal.org/blog/rss.xml" },
