@@ -16,7 +16,7 @@ from tulsa.models import Blog
 class DvulnComSpider(Spider):
     def __init__(self, **kwarg: Any) -> None:
         super().__init__(default_request_handler=self.default_request_handler, **kwarg)
-        self.router._handlers_by_label["fetch_articles"] = self.fetch_articles
+        self.router._handlers_by_label["fetch_articles"] = self.fetch_articles # pyright: ignore [reportPrivateUsage]
 
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]

@@ -62,7 +62,7 @@ class HackenIoSpider(Spider):
             )
             return
 
-        published = cast(str | None, context.request.user_data.get("published"))
+        published = cast(str | None, context.request.user_data.get("published")) # pyright: ignore [reportUnknownMemberType]
         if published:
             published = parse_date(published)
             if published:
