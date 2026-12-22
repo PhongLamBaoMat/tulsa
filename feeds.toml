@@ -1143,7 +1143,6 @@ rss = [
   { category = "generic", url = "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftDefenderCloudBlog" },
   { category = "generic", url = "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftSentinelBlog" },
   { category = "generic", url = "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Sysinternals-Blog" },
-  { category = "generic", url = "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Vulnerability-Management" },
   { category = "generic", url = "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=securityexposuremanagement" },
   { category = "generic", url = "https://tekwizz123.hashnode.dev/rss.xml" },
   { category = "generic", url = "https://terrapinlabs.io/index.xml" },
