@@ -559,6 +559,7 @@ rss = [
   { category = "generic", url = "https://falconforce.nl/category/red-teaming/feed/" },
   { category = "generic", url = "https://farena.in/feed.xml" },
   { category = "generic", url = "https://feed.cnblogs.com/blog/u/406975/rss/" },
+  { category = "generic", url = "https://feed.syonsecurity.com/rss" },
   { category = "generic", url = "https://feeds.feedburner.com/GynvaelColdwindEN" },
   { category = "generic", url = "https://feeds.feedburner.com/HaveIBeenPwnedLatestBreaches" },
   { category = "generic", url = "https://feeds.feedburner.com/akamai/blog", in_urls = [
@@ -1456,7 +1457,6 @@ rss = [
   { category = "generic", url = "https://www.sonarsource.com/blog/rss.xml" },
   { category = "generic", url = "https://www.sygnia.co/category/blog/feed/" },
   { category = "generic", url = "https://www.synthesis.to/feed.xml" },
-  { category = "generic", url = "https://www.syonsecurity.com/blog-feed.xml" },
   { category = "generic", url = "https://www.sysdig.com/blog/rss.xml" },
   { category = "generic", url = "https://www.thecyber.dad/feed" },
   { category = "generic", url = "https://www.thedfirspot.com/blog-feed.xml" },
