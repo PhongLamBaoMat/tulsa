@@ -1292,9 +1292,6 @@ rss = [
   { category = "generic", url = "https://www.cyber.gov.au/rss/threats", allow_empty = true },
   { category = "generic", url = "https://www.cyberark.com/resources/threat-research-blog.rss" },
   { category = "generic", url = "https://www.cybercrimediaries.com/blog-feed.xml" },
-  { category = "generic", url = "https://www.cybereason.com/blog/rss.xml", only_tags = [
-    "research",
-  ] },
   { category = "generic", url = "https://www.cyberis.com/blog/feed.rss" },
   { category = "generic", url = "https://www.cybertriage.com/feed/" },
   { category = "generic", url = "https://www.da.vidbuchanan.co.uk/blog/rss.xml" },
