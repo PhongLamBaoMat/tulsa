@@ -1365,7 +1365,6 @@ rss = [
     "/PENETRATION/",
   ] },
   { category = "generic", url = "https://www.legacyy.xyz/feed.xml" },
-  { category = "generic", url = "https://www.legitsecurity.com/blog/rss.xml" },
   { category = "generic", url = "https://www.levelblue.com/blogs/spiderlabs-blog/rss.xml" },
   { category = "generic", url = "https://www.leviathansecurity.com/blog?format=rss" },
   { category = "generic", url = "https://www.lodsb.com/rss.xml" },
