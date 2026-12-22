@@ -877,6 +877,7 @@ rss = [
   { category = "generic", url = "https://overreacted.io/rss.xml" },
   { category = "generic", url = "https://ozuriexv.github.io/feed.xml" },
   { category = "generic", url = "https://p1tsi.github.io/feed.xml" },
+  { category = "generic", url = "https://p3rr0x.github.io/feed.xml" },
   { category = "generic", url = "https://pacibsp.github.io/feed.xml" },
   { category = "generic", url = "https://pacibsp.github.io/feed.xml" },
   { category = "generic", url = "https://pagedout.institute/atom.xml" },
