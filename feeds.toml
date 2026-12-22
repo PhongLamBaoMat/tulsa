@@ -78,6 +78,7 @@ rss = [
   { category = "blockchain", url = "https://blog.trailofbits.com/categories/blockchain/index.xml" },
   { category = "blockchain", url = "https://blog.verichains.io/feed" },
   { category = "blockchain", url = "https://dedaub.com/blog/index.xml" },
+  { category = "blockchain", url = "https://immunefi.com/blog/rss/" },
   { category = "blockchain", url = "https://medium.com/feed/@fuzzland_team" },
   { category = "blockchain", url = "https://medium.com/feed/numen-cyber-labs/tagged/web3" },
   { category = "blockchain", url = "https://osec.io/rss.xml" },
