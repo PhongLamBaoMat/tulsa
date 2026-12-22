@@ -1470,7 +1470,9 @@ rss = [
   { category = "generic", url = "https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/rss.xml" },
   { category = "generic", url = "https://www.vaadata.com/blog/feed/" },
   { category = "generic", url = "https://www.validin.com/index.xml" },
-  { category = "generic", url = "https://www.varonis.com/blog/tag/threat-research/rss.xml" },
+  { category = "generic", url = "https://www.varonis.com/feeds/rss.xml", only_tags = [
+    "Threat Research",
+  ] },
   { category = "generic", url = "https://www.virusbulletin.com/rss" },
   { category = "generic", url = "https://www.vmray.com/feed/", exclude_tags = [
     "events and news",
