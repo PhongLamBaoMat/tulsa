@@ -673,6 +673,7 @@ rss = [
   { category = "generic", url = "https://joaxcar.com/blog/feed/" },
   { category = "generic", url = "https://joev.dev/feed.rss" },
   { category = "generic", url = "https://johnfitz.me/feed/" },
+  { category = "generic", url = "https://johnjean.io/feed.xml" },
   { category = "generic", url = "https://johnstawinski.com/feed/" },
   { category = "generic", url = "https://joonas.fi/feed.xml" },
   { category = "generic", url = "https://jorgequestforknowledge.wordpress.com/feed/" },
