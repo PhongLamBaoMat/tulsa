@@ -1,5 +1,3 @@
-from datetime import datetime
-from time import mktime
 from typing import Any, override
 from urllib.parse import urljoin
 
@@ -8,7 +6,6 @@ from crawlee.crawlers import ParselCrawlingContext
 from crawlee.statistics import FinalStatistics
 
 from tulsa import Spider
-from tulsa.helpers import parse_date
 from tulsa.models import Blog
 
 
@@ -22,7 +19,7 @@ class NccgroupComSpider(Spider):
         return await super().run(
             [
                 Request.from_url(
-                    "https://www.nccgroup.com/us/research-blog",
+                    "https://www.nccgroup.com/research/research-articles",
                     label="fetch_articles",
                 )
             ]
@@ -47,9 +44,5 @@ class NccgroupComSpider(Spider):
                 f"{context.request.url} | Cannot find title or url HTML element"
             )
             return
-        published = context.selector.xpath('//p[@class="c-banner__date"]/text()').get()
-        if published:
-            published = parse_date(published)
-            if published:
-                item.published = datetime.fromtimestamp(mktime(published))
+
         yield item

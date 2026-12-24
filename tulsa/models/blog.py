@@ -70,6 +70,9 @@ class Blog(BaseModel):
             or selector.xpath(
                 '//head/meta[@name="article:modified_time"]/@content'
             ).get()
+            or selector.xpath(
+                '//head/meta[@class="swiftype" and @data-type="date"]/@content'
+            ).get()
         )
         author = selector.xpath('//head/meta[@name="author"]/@content').get()
         item = Blog(url=url, title=title)
