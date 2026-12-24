@@ -455,6 +455,7 @@ rss = [
   { category = "generic", url = "https://cyberthint.io/category/threat-intelligence-reports/feed/" },
   { category = "generic", url = "https://cyble.com/blog/feed/" },
   { category = "generic", url = "https://cycode.com/blog/tag/research/feed/" },
+  { category = "generic", url = "https://cyku.tw/index.xml" },
   { category = "generic", url = "https://cyllective.com/blog/feed.xml" },
   { category = "generic", url = "https://d01a.github.io/index.xml" },
   { category = "generic", url = "https://d3ext.github.io/feed.xml" },
