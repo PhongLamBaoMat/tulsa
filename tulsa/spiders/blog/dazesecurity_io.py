@@ -24,6 +24,10 @@ class DazesecurityIo(Spider):
         items = context.selector.xpath(
             '//div[@class="MuiGrid2-root MuiGrid2-direction-xs-row MuiGrid2-grid-xs-1 mui-g3uult"]'
         )
+        if len(items) == 0:
+            context.log.error(f"{context.request.url} | Cannot find HTML element")
+            return
+
         for entry in items:
             title = entry.xpath(".//h5/text()").get()
             if not title:
