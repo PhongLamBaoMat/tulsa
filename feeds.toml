@@ -911,6 +911,7 @@ rss = [
   { category = "generic", url = "https://pgj11.com/feed.xml" },
   { category = "generic", url = "https://phil242.wordpress.com/feed/" },
   { category = "generic", url = "https://philkeeble.com/feed.xml" },
+  { category = "generic", url = "https://phonglambaomat.github.io/feed.xml" },
   { category = "generic", url = "https://pierrekim.github.io/blog/feed.xml" },
   { category = "generic", url = "https://pilfer.github.io/index.xml" },
   { category = "generic", url = "https://plowsec.github.io/atom.xml" },
