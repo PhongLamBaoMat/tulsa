@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from datetime import datetime
 from time import mktime
-from typing import Annotated, Any
+from typing import Annotated, Any, cast
 from urllib.parse import urljoin
 
 from parsel.selector import Selector
@@ -92,7 +92,9 @@ class Blog(BaseModel):
     @staticmethod
     def from_json_schema(obj: dict[str, Any]) -> Blog | None:
         """
-        Current supports "SocialMediaPosting", "Article"
+        Current supports "SocialMediaPosting", "Article", "BlogPosting", "WebSite"
+
+        `baseURL` key provides base URL in the case `url`'s value is missing base URL
         """
         title = None
         url = None
@@ -109,7 +111,7 @@ class Blog(BaseModel):
             published = parse_date(obj["datePublished"])
             if obj.get("author") and obj["author"].get("name"):
                 author = obj["author"]["name"]
-        elif obj.get("@type") == "Article":
+        elif obj.get("@type") == "Article" or obj.get("@type") == "BlogPosting":
             title = obj.get("name") or obj.get("headline")
             url = obj.get("url") or (
                 obj["mainEntityOfPage"]["@id"]
@@ -134,6 +136,10 @@ class Blog(BaseModel):
 
         if not url or not title:
             return None
+
+        base_url = cast(str | None, obj.get("baseURL"))
+        if base_url:
+            url = urljoin(base_url, url)
 
         item = Blog(url=url, title=title)
         if description:
