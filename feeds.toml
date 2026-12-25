@@ -895,7 +895,6 @@ rss = [
     "威胁情报",
   ] },
   { category = "generic", url = "https://papermtn.co.uk/feed/" },
-  { category = "generic", url = "https://parsiya.net/index.xml" },
   { category = "generic", url = "https://pascscha.ch/weblog/rss/" },
   { category = "generic", url = "https://paul.koeck.dev/rss.xml" },
   { category = "generic", url = "https://paulsanders.co.uk/rss/" },
