@@ -817,6 +817,7 @@ rss = [
     "moonlock lab",
   ] },
   { category = "generic", url = "https://moopinger.github.io/blog/feed.xml" },
+  { category = "generic", url = "https://morph3.blog/feed.xml" },
   { category = "generic", url = "https://mostafatoumi.github.io/feed.xml" },
   { category = "generic", url = "https://mouha.be/feed/" },
   { category = "generic", url = "https://mrbruh.com/index.xml" },
