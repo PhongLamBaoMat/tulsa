@@ -1483,6 +1483,7 @@ rss = [
   { category = "generic", url = "https://xboxoneresearch.github.io/feed.xml" },
   { category = "generic", url = "https://xcellerator.github.io/index.xml" },
   { category = "generic", url = "https://xen0vas.github.io/feed.xml" },
+  { category = "generic", url = "https://xenops.ae/blog/rss.xml" },
   { category = "generic", url = "https://xia0.sh/rss.xml" },
   { category = "generic", url = "https://xmcyber.com/blog/feed" },
   { category = "generic", url = "https://xphantom.nl/feed.xml" },
