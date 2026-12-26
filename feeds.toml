@@ -233,6 +233,7 @@ rss = [
   { category = "generic", url = "https://blog.ankursundara.com/rss/" },
   { category = "generic", url = "https://blog.apnic.net/tag/security/feed/" },
   { category = "generic", url = "https://blog.aquia.us/feed.xml" },
+  { category = "generic", url = "https://blog.arkark.dev/rss.xml" },
   { category = "generic", url = "https://blog.assetnote.io/feed.xml" },
   { category = "generic", url = "https://blog.attify.com/rss/" },
   { category = "generic", url = "https://blog.bitsadmin.com/feed.xml" },
