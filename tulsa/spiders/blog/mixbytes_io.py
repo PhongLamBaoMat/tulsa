@@ -31,7 +31,7 @@ class MixbytesIoSpider(Spider):
                 f"{context.request.url} | Cannot find url or title HTML element"
             )
             return
-        date = cast(str | None, context.request.user_data.get("date"))  # pyright: ignore [reportUnknownMemberType]
+        date = cast(str | None, context.request.user_data.get("date"))
         if date:
             published = parse_date(date)
             if published:
