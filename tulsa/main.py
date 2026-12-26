@@ -13,6 +13,7 @@ from apscheduler.schedulers.asyncio import (  # pyright: ignore [reportMissingTy
 from crawlee.crawlers import BasicCrawlingContext
 from dotenv import load_dotenv
 from sentry_sdk.integrations.asyncio import AsyncioIntegration
+from sentry_sdk.integrations.logging import LoggingIntegration
 from sentry_sdk.utils import event_from_exception
 
 from tulsa.spiders import get_spiders
@@ -48,9 +49,9 @@ async def main() -> None:
     if dsn:
         _ = sentry_sdk.init(
             dsn=dsn,
-            send_default_pii=False,
             integrations=[
                 AsyncioIntegration(),
+                LoggingIntegration(event_level=logging.ERROR),
             ],
         )
     else:
