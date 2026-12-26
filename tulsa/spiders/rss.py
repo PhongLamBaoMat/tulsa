@@ -116,13 +116,11 @@ def __process_entry_summary(entry: Item) -> str | None:
     if not summary:
         return None
 
-    summary = cast(str, BeautifulSoup(summary, "lxml").text).strip()
+    summary = BeautifulSoup(summary, "lxml").text.strip()
     # Sometimes, the summary is very short, it isn't enough text
     # So we will use `entry.content` instead
     if entry.get("content"):
-        new_summary = cast(
-            str, BeautifulSoup(entry["content"][0].value, "lxml").text
-        ).strip()
+        new_summary = BeautifulSoup(entry["content"][0].value, "lxml").text.strip()
         if len(summary) < len(new_summary) and len(summary) < 20:
             summary = new_summary
 

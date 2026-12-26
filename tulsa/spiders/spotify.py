@@ -50,7 +50,7 @@ async def default_handler(context: ParselCrawlingContext) -> AsyncIterator[Blog]
 async def fetch_access_token(context: ParselCrawlingContext):
     res = json.loads(await context.http_response.read())
     access_token = f"{res['token_type']} {res['access_token']}"
-    context.request.user_data["access_token"] = access_token  # pyright: ignore [reportUnknownMemberType]
+    context.request.user_data["access_token"] = access_token
 
 
 @final
@@ -81,7 +81,7 @@ class SpotifySpider(Spider):
             label="fetch_access_token",
         )
         _ = await super().run([req])
-        access_token: str | None = req.user_data.get("access_token")  # pyright: ignore [reportAssignmentType, reportUnknownMemberType, reportUnknownVariableType]
+        access_token: str | None = req.user_data.get("access_token")  # pyright: ignore [reportAssignmentType]
         if not access_token:
             raise ValueError("Cannot get access token")
 

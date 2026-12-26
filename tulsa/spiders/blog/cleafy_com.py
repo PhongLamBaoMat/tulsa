@@ -19,7 +19,7 @@ async def default_request_handler(context: ParselCrawlingContext):
             f"{context.request.url} | Cannot find url or title HTML element"
         )
         return
-    published = cast(str | None, context.request.user_data.get("published"))  # pyright: ignore [reportUnknownMemberType]
+    published = cast(str | None, context.request.user_data.get("published"))
     if published:
         published = parse_date(published)
         if published:

@@ -46,10 +46,10 @@ async def default_handler(context: ParselCrawlingContext) -> AsyncIterator[Blog]
 
 
 async def prefetch_url(context: ParselCrawlingContext):
-    max_items = context.request.user_data.get("max_items", 20)  # pyright: ignore [reportUnknownMemberType, reportUnknownVariableType]
-    if not context.request.user_data.get("token"):  # pyright: ignore [reportUnknownMemberType]
+    max_items = context.request.user_data.get("max_items", 20)
+    if not context.request.user_data.get("token"):
         raise ValueError("Missing `token` field.")
-    token = context.request.user_data.get("token")  # pyright: ignore [reportUnknownMemberType, reportUnknownVariableType]
+    token = context.request.user_data.get("token")
 
     res = json.loads(await context.http_response.read())
     url = f"{res['posts']['selfLink']}?fetchBodies=true&fetchImages=true"
@@ -74,9 +74,9 @@ class BlogspotSpider(Spider):
         new_requests: list[Request] = []
         for r in requests:
             req = Request.from_url(f"https://www.googleapis.com/blogger/v3/blogs/byurl?url={r.url}&key={token}")
-            req.user_data["token"] = token  # pyright: ignore [reportUnknownMemberType]
-            req.user_data["max_items"] = 20  # pyright: ignore [reportUnknownMemberType]
-            req.user_data["label"] = "prefetch"  # pyright: ignore [reportUnknownMemberType]
+            req.user_data["token"] = token
+            req.user_data["max_items"] = 20
+            req.user_data["label"] = "prefetch"
             new_requests.append(req)
         self.requests = new_requests
 
