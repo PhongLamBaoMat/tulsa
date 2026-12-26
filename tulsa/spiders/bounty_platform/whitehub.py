@@ -45,5 +45,4 @@ class WhitehubNetSpider(Spider):
             if entry["user"].get("is_public"):
                 item.reporter = entry["user"]["username"]
 
-            context.log.info(item)
             yield item

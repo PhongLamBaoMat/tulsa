@@ -1,7 +1,8 @@
-import json
+from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
-from typing import Any, override
+from typing import Any, cast, override
+from urllib.parse import urljoin
 
 from crawlee import Request
 from crawlee.crawlers import ParselCrawlingContext
@@ -15,12 +16,13 @@ from tulsa.models import Blog, Category
 class HackenIoSpider(Spider):
     def __init__(self, **kwarg: Any) -> None:
         super().__init__(default_request_handler=self.default_request_handler, **kwarg)
+        self.router._handlers_by_label["fetch_articles"] = self.fetch_articles # pyright: ignore [reportPrivateUsage]
 
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]
         return await super().run(
             [
-                Request.from_url(url, headers={"Rsc": "1"})
+                Request.from_url(url, label="fetch_articles")
                 for url in [
                     "https://hacken.io/category/case-studies/",
                     "https://hacken.io/category/reports/",
@@ -29,28 +31,42 @@ class HackenIoSpider(Spider):
         )
 
     @staticmethod
-    async def default_request_handler(context: ParselCrawlingContext):
-        res = (await context.http_response.read()).decode()
-        pos = res.rfind("2f:[")
-        json_data = res[pos + 3 :].split("\n")[0]
-        j = json.loads(json_data)
-        items = j[1][3]["posts"]["list"]
+    async def fetch_articles(context: ParselCrawlingContext):
+        items = context.selector.xpath(
+            '//li[@class="styles_articleCard__KSat6"]'
+        )
+        if len(items) == 0:
+            context.log.error(f"{context.request.url} | Cannot find HTML element")
+            return
 
+        requests: list[Request] = []
         for entry in items:
-            title = entry["title"]
-            if "/case-studies/" in context.request.url:
-                url = f"https://hacken.io/case-studies/{entry['slug']}"
-            else:
-                url = f"https://hacken.io/insights/{entry['slug']}"
-            description = entry["excerpt"]
-            thumbnail = entry["feature_image"]
-            published = parse_date(entry["published_at"])
+            url = entry.xpath(".//a/@href").get()
+            if not url:
+                context.log.error(
+                    f"{context.request.url} | Cannot find url HTML element"
+                )
+                continue
+            url = urljoin(context.request.loaded_url or context.request.url, url)
+            published = entry.xpath('.//time/@datetime').get()
+            requests.append(Request.from_url(url, user_data={"published": published}))
 
-            item = Blog(url=url, title=title)
-            item.description = description
-            item.thumbnail = thumbnail
+        await context.add_requests(requests)
+
+    @staticmethod
+    async def default_request_handler(context: ParselCrawlingContext) -> AsyncIterator[Blog]:
+        item = Blog.from_html_selector(context.selector)
+        if not item:
+            context.log.error(
+                f"{context.request.url} | Cannot find url or title HTML element"
+            )
+            return
+
+        published = cast(str | None, context.request.user_data.get("published")) # pyright: ignore [reportUnknownMemberType]
+        if published:
+            published = parse_date(published)
             if published:
                 item.published = datetime.fromtimestamp(mktime(published))
-            item.category = Category.Blockchain
+        item.category = Category.Blockchain
 
-            yield item
+        yield item

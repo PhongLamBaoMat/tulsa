@@ -1,9 +1,9 @@
-import json
+from collections.abc import AsyncIterator
 from datetime import datetime
 from time import mktime
 from typing import Any, override
+from urllib.parse import urljoin
 
-from crawlee import Request
 from crawlee.crawlers import ParselCrawlingContext
 from crawlee.statistics import FinalStatistics
 
@@ -18,27 +18,41 @@ class AisleComSpider(Spider):
 
     @override
     async def run(self) -> FinalStatistics:  # pyright: ignore [reportIncompatibleMethodOverride]
-        return await super().run(
-            [Request.from_url("https://aisle.com", headers={"Rsc": "1"})]
-        )
+        return await super().run(["https://aisle.com/research"])
 
     @staticmethod
-    async def default_request_handler(context: ParselCrawlingContext):
-        res = (await context.http_response.read()).decode()
-        pos = res.rfind("6:[")
-        json_data = res[pos + 2 :]
-        j = json.loads(json_data.split("\n")[0])
-        items = j[3]["children"][6][3]["children"][3]["posts"]
+    async def default_request_handler(context: ParselCrawlingContext) -> AsyncIterator[Blog]:
+        items = context.selector.xpath('//div[@class="arcade_research-grid__dY7yH"]/a')
+        if len(items) == 0:
+            context.log.error(f"{context.request.url} | Cannot find HTML element")
+            return
 
         for entry in items:
-            title = entry["title"]
-            url = f"https://aisle.com/blog/{entry['slug']}"
-            thumbnail = entry["heroImage"]["url"]
-            published = parse_date(entry["publishedAt"])
+            title = entry.xpath(".//h3/text()").get()
+            if not title:
+                context.log.error(
+                    f"{context.request.url} | Cannot find title HTML element"
+                )
+                continue
+            url = entry.xpath("./@href").get()
+            if not url:
+                context.log.error(
+                    f"{context.request.url} | Cannot find url HTML element"
+                )
+                continue
+            url = urljoin(context.request.loaded_url or context.request.url, url)
+            description = entry.xpath('.//div[@class="arcade_card-body__vEGPI"]/p/text()').get()
+            thumbnail = entry.xpath('.//img/@src').get()
+            published = entry.xpath(".//time/@datetime").get()
 
             item = Blog(url=url, title=title)
-            item.thumbnail = thumbnail
+            if description:
+                item.description = description
+            if thumbnail:
+                item.thumbnail = thumbnail
             if published:
-                item.published = datetime.fromtimestamp(mktime(published))
+                published = parse_date(published)
+                if published:
+                    item.published = datetime.fromtimestamp(mktime(published))
 
             yield item
