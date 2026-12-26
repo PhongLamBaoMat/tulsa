@@ -5,9 +5,9 @@ from urllib.parse import urljoin
 from crawlee import Request
 from crawlee.crawlers import ParselCrawlingContext
 from crawlee.statistics import FinalStatistics
-from tulsa.models import Blog, Category
 
 from tulsa import Spider
+from tulsa.models import Blog, Category
 
 
 class DesecurityIoSpider(Spider):
