@@ -2,16 +2,16 @@ name: Python lints, formats and test
 
 on:
   push:
-    paths: ['**.py', '**.pyi']
+    paths: ['uv.lock', '**.py', '**.pyi']
     branches:
       - main
   pull_request:
-    paths: ['**.py', '**.pyi']
-    
+    paths: ['uv.lock', '**.py', '**.pyi']
+
 jobs:
   python-format:
     runs-on: ubuntu-latest
-    steps: 
+    steps:
       - name: Checkout sources
         uses: actions/checkout@v5
 
