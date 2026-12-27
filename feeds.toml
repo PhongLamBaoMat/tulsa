@@ -388,6 +388,7 @@ rss = [
   { category = "generic", url = "https://breachidents.com/feed.xml" },
   { category = "generic", url = "https://breakdev.org/rss/" },
   { category = "generic", url = "https://brightprogrammer.in/index.xml" },
+  { category = "generic", url = "https://brosu.dev/index.xml" },
   { category = "generic", url = "https://brutecat.com/rss.xml" },
   { category = "generic", url = "https://bryce.co/index.xml" },
   { category = "generic", url = "https://btlfry.gitlab.io/notes/index.xml" },
