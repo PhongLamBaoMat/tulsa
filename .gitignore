@@ -15,4 +15,7 @@ storage
 # Private environment setup
 .env
 
+# git-cliff
+CHANGELOG.md
+
 .ruff_cache
