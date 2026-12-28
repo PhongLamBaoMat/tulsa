@@ -587,6 +587,7 @@ rss = [
   { category = "generic", url = "https://gerbsec.com/feed.xml" },
   { category = "generic", url = "https://gergelykalman.com/feeds/all.atom.xml" },
   { category = "generic", url = "https://gfw.report/index.xml" },
+  { category = "generic", url = "https://gikaku.net/feed/" },
   { category = "generic", url = "https://gildasio.gitlab.io/feed.xml" },
   { category = "generic", url = "https://github.blog/tag/github-security-lab/feed/" },
   { category = "generic", url = "https://gkarchemsky.com/feed.xml" },
