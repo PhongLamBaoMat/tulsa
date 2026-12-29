@@ -1,5 +1,7 @@
 # Tulsa
 
+![Tulsa's logo](assets/logo-340x320.png)
+
 Bot thu nhặt tin tức về lĩnh vực an toàn thông tin (cyber security).
 
 ## Cài đặt môi trường phát triển
