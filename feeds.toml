@@ -53,6 +53,7 @@ blogspot = [
   { category = "generic", url = "https://security.googleblog.com" },
   { category = "generic", url = "https://securitynik.blogspot.com" },
   { category = "generic", url = "https://standa-note.blogspot.com" },
+  { category = "generic", url = "https://tracelabs.org/blog/feed/" },
   { category = "generic", url = "https://tyranidslair.blogspot.com" },
   { category = "generic", url = "https://whitehathaji.blogspot.com" },
   { category = "generic", url = "https://www.curatedintel.org" },
