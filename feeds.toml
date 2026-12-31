@@ -221,6 +221,7 @@ rss = [
   { category = "generic", url = "https://binsec.no/feed.xml" },
   { category = "generic", url = "https://bishopfox.com/feeds/technology.rss" },
   { category = "generic", url = "https://blackhoodie.re/feed.xml" },
+  { category = "generic", url = "https://blacksnufkin.github.io/feed.xml" },
   { category = "generic", url = "https://blacktop.github.io/ipsw/blog/rss.xml" },
   { category = "generic", url = "https://blackwinghq.com/blog/index.xml" },
   { category = "generic", url = "https://blahcat.github.io/atom.xml" },
