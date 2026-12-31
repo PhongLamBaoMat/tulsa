@@ -1145,6 +1145,7 @@ rss = [
   { category = "generic", url = "https://tbt.qkation.com/atom.xml" },
   { category = "generic", url = "https://tdot.fish/feed.xml" },
   { category = "generic", url = "https://team-atlanta.github.io/blog/index.xml" },
+  { category = "generic", url = "https://techanarchy.net/rss/" },
   { category = "generic", url = "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=AzureNetworkSecurityBlog" },
   { category = "generic", url = "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftDefenderCloudBlog" },
   { category = "generic", url = "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftSentinelBlog" },
