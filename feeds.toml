@@ -56,7 +56,6 @@ blogspot = [
   { category = "generic", url = "https://www.kumar.ninja" },
   { category = "generic", url = "https://www.mannulinux.org" },
   { category = "generic", url = "https://www.mathyvanhoef.com" },
-  { category = "generic", url = "https://www.opensourcesecuritypodcast.com" },
   { category = "generic", url = "https://www.reversemode.com" },
   { category = "generic", url = "https://www.righto.com" },
   { category = "generic", url = "https://www.ringzerolabs.com" },
