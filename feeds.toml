@@ -1422,6 +1422,7 @@ rss = [
   { category = "generic", url = "https://www.quasarops.com/feed.xml" },
   { category = "generic", url = "https://www.r00tedsec.es/index.xml" },
   { category = "generic", url = "https://www.rafaybaloch.com/rss.xml" },
+  { category = "generic", url = "https://www.ragbleed.com/rss.xml" },
   { category = "generic", url = "https://www.rcesecurity.com/feed/" },
   { category = "generic", url = "https://www.recordedfuture.com/feed", only_tags = [
     "research (insikt)",
